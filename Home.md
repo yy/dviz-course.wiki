@@ -1,5 +1,7 @@
 Welcome to the dviz-course wiki!
 
+# Main
+
 - [[Schedule]]
 
 # Topics
