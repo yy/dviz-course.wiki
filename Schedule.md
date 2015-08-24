@@ -1,6 +1,6 @@
 | Week | Lecture                              | Lab                                  |
 |------|--------------------------------------|--------------------------------------|
-| 1    | [Introduction](https://github.com/yy/dviz-course/blob/master/w01-intro/READMD.md)                         | Visualization tools and Python stack |
+| 1    | [Introduction](https://github.com/yy/dviz-course/blob/master/w01-intro/class.md)                         | [Visualization tools and Python stack](https://github.com/yy/dviz-course/blob/master/w01-intro/lab.md) |
 | 2    | [History and integrity](https://github.com/yy/dviz-course/blob/master/w02-history-integrity-review/READMD.md)                | Python review and IPython notebook   |
 | 3    | (Labor day)                          | Python visualization tools           |
 | 4    | Perception and design                                                      ||
