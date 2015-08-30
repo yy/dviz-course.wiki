@@ -38,7 +38,7 @@ Good critiques contain the following elements:
 
 ## Comments 
 
-Good comments are informative, thought-provoking, or insightful. Be polite and positive, and always try to add something to the discussion. Feel free to express your feeling about the visualization -- "I love this visualization!!!" -- but also write more thoughtful comments. Major categories of comments will fall into one of the followings:
+Good comments are informative, thought-provoking, or insightful. Be polite and positive, and always try to add something to the discussion. Feel free to express your feeling about the visualization — "I love this visualization!!!" — but also write more thoughtful comments. Major categories of comments will fall into one of the followings:
 
 1. **Information**: you may provide relevant facts, other data, or visualizations (e.g. "there is another visualization that is based on the same dataset. They used a completely different set of methods and ..."). 
 2. **Question**: you may ask interesting and thought-provoking questions about the visualization (e.g. "Given these other potential choices of visualization methods x, y, and z -- that are perfectly suitable for this dataset -- are there special reasons to use method A?")
