@@ -1,6 +1,10 @@
 # Basic information
 
-To create effective and engaging visualizations, it is important to examine existing failures and successes. Dissecting and analyzing other visualizations allow us to translate nebulous and abstract principles into concrete working knowledge. Each week, some of you will identify interesting, great, or horrid examples and post critiques on the [Canvas discussion board](https://iu.instructure.com/courses/1491438/discussion_topics). The **due for the critques is Tuesday each week**. When the critique is posted, others can start write comments and discussions. The **discussion is due at the next Tuesday (one week after the critique)**. 
+To create effective and engaging visualizations, it is important to examine existing failures and successes. Dissecting and analyzing other visualizations allow us to translate nebulous and abstract principles into concrete working knowledge. Each week, some of you will identify interesting, great, or horrid examples and post critiques on the [Canvas discussion board](https://iu.instructure.com/courses/1491438/discussion_topics). The **due for the critques is Tuesday each week**. When the critique is posted, others can start write comments and discussions. The **discussion is due at the next Tuesday (one week after the critique)**. When you post a critique use the following format for the title:
+
+    W5 critique: XXXX
+
+Change `W5` part to be the week number. 
 
 # Things to remember when you do online discussion
 
