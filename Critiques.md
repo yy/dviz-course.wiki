@@ -25,9 +25,13 @@ See [Resources](https://github.com/yy/dviz-course/wiki/Resources#media-forums-an
 
 # What should I write?
 
-Good critiques will explain 
+Good critiques contain the following elements: 
 
-1. Overview -- What the visualization is about: a brief overview of the data, objective, and techniques of the visualization
-1. Data: What kinds of datasets are used in the visualization? 
-1. Techniques:
-1. 
+1. **Overview -- What the visualization is about**: a brief overview of the data, objective, and techniques of the visualization
+1. **Explanation of data**: What kinds of datasets are used in the visualization? Is it a time series, categorical, geospatial, network, or something else? How many dimensions does the visualization use? How about the credibility of the dataset?
+1. **Explanation of visualization techniques**: what kinds of visualization methods are used? Does it use histogram? or scatterplot? 
+1. **Effectiveness of the visualization**: does the visualization achieve its objective well? Which methods do or do not work? Why? Are there better ways to visualize the same information? 
+1. **Integrity of the visualization**: does it distort data in some ways? are there any biases that can be corrected by employing other ways to visualize the data?
+1. **Design**: how well/badly is it designed? Why? Is it engaging? Can there be improvements?
+
+
