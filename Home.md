@@ -5,6 +5,7 @@ Welcome to the dviz-course wiki!
 - [[Schedule]]
 - [[Resources]]
 - [[Projects]]
+- [[Critiques]]
 
 # Topics
 
