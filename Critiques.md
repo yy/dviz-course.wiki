@@ -25,6 +25,8 @@ See [Resources](https://github.com/yy/dviz-course/wiki/Resources#media-forums-an
 
 # What should I write?
 
+## Critique 
+
 Good critiques contain the following elements: 
 
 1. **Overview -- What the visualization is about**: a brief overview of the data, objective, and techniques of the visualization
@@ -34,4 +36,11 @@ Good critiques contain the following elements:
 1. **Integrity of the visualization**: does it distort data or make use of perceptual biases to give wrong impression? are there any biases that can be corrected by employing other ways to visualize the data?
 1. **Design**: how well/badly is it designed? Why? Is it engaging? Can there be improvements?
 
+## Comments 
+
+Good comments are informative, thought-provoking, or insightful. Be polite and positive, and always try to add something to the discussion. Feel free to express your feeling about the visualization -- "I love this visualization!!!" -- but also write more thoughtful comments. Major categories of comments will fall into one of the followings:
+
+1. **Information**: you may provide relevant facts, other data, or visualizations (e.g. "there is another visualization that is based on the same dataset. They used a completely different set of methods and ..."). 
+2. **Question**: you may ask interesting and thought-provoking questions about the visualization (e.g. "Given these other potential choices of visualization methods x, y, and z -- that are perfectly suitable for this dataset -- are there special reasons to use method A?")
+3. **Analysis**: you may provide further analysis on the visualization techniques or dataset (e.g. "another little technique that is used in this part of the visualization is ... This is an effective way because ..."). 
 
