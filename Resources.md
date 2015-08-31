@@ -2,6 +2,28 @@
 
 ## Python stack
 
+### IPython notebook
+
+- http://ipython.org/notebook.html
+- [A gallery of interesting IPython Notebooks](https://github.com/ipython/ipython/wiki/A-gallery-of-interesting-IPython-Notebooks) - a ton of examples!
+
+### Matplotlib
+
+- http://matplotlib.org/
+- [A great matplotlib tutorial, part of the fantastic Lectures on Scientific Computing with Python by J.R. Johansson](http://nbviewer.ipython.org/github/jrjohansson/scientific-python-lectures/blob/master/Lecture-4-Matplotlib.ipynb)
+
+### Pandas
+
+- http://pandas.pydata.org/
+
+### Seaborn
+
+- http://stanford.edu/~mwaskom/software/seaborn/
+
+### Bokeh
+
+- http://bokeh.pydata.org/en/latest/
+
 ## D3.js
 
 - http://d3js.org
