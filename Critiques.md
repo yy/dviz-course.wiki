@@ -25,7 +25,7 @@ More advices: [The Core Rules of Netiquette](http://www.sci.utah.edu/~miriah/cs6
 1. The homepages of data visualization gurus
 1. ...
 
-See [Resources](https://github.com/yy/dviz-course/wiki/Resources#media-forums-and-blogs-about-visualization). If you monitor several big places such as [538](http://fivethirtyeight.com), [NYT Upshot](http://www.nytimes.com/upshot/?_r=0), [Reddit: DataIsBeautiful](https://www.reddit.com/r/dataisbeautiful/), etc. You will be able to find many interesting visualizations. 
+See [Resources](https://github.com/yy/dviz-course/wiki/Resources#media-forums-and-blogs-about-visualization). If you monitor several big places such as [538](http://fivethirtyeight.com) (they have [a lot of datasets and source code available](https://github.com/fivethirtyeight/data)), [NYT Upshot](http://www.nytimes.com/upshot/?_r=0), [Reddit: DataIsBeautiful](https://www.reddit.com/r/dataisbeautiful/), etc. You will be able to find many interesting visualizations. 
 
 # What and how should I write?
 
@@ -49,4 +49,3 @@ Good comments are informative, thought-provoking, or insightful. Be polite and p
 1. **Information**: you may provide relevant facts, other data, or visualizations (e.g. "there is another visualization that is based on the same dataset. They used a completely different set of methods and ..."). 
 2. **Question**: you may ask interesting and thought-provoking questions about the visualization (e.g. "Given these other potential choices of visualization methods x, y, and z -- that are perfectly suitable for this dataset -- are there special reasons to use method A?")
 3. **Analysis**: you may provide further analysis on the visualization techniques or dataset (e.g. "another little technique that is used in this part of the visualization is ... This is an effective way because ..."). 
-
