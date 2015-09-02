@@ -27,9 +27,11 @@ More advices: [The Core Rules of Netiquette](http://www.sci.utah.edu/~miriah/cs6
 
 See [Resources](https://github.com/yy/dviz-course/wiki/Resources#media-forums-and-blogs-about-visualization). If you monitor several big places such as [538](http://fivethirtyeight.com), [NYT Upshot](http://www.nytimes.com/upshot/?_r=0), [Reddit: DataIsBeautiful](https://www.reddit.com/r/dataisbeautiful/), etc. You will be able to find many interesting visualizations. 
 
-# What should I write?
+# What and how should I write?
 
 ## Critique 
+
+See [[Critique examples]]. 
 
 Good critiques contain the following elements: 
 
