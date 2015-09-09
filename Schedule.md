@@ -3,7 +3,7 @@
 | 1    | [Introduction](https://github.com/yy/dviz-course/blob/master/w01-intro/class.md)                         | [Visualization tools and Python stack](https://github.com/yy/dviz-course/blob/master/w01-intro/lab.md) |
 | 2    | [History and integrity](https://github.com/yy/dviz-course/blob/master/w02-history-integrity-review/class.md)                | [Python review and IPython notebook](https://github.com/yy/dviz-course/blob/master/w02-history-integrity-review/lab.md)   |
 | 3    | (Labor day)                          | Python visualization tools           |
-| 4    | Perception and design | Perception and design |
+| 4    | [Perception and design](https://github.com/yy/dviz-course/blob/master/w04-perception-design/class.md) | Perception and design |
 | 5    | Data and Fundamental visualization I (low dimensional data) | Fundamental visualization I |
 | 6    | Fundamental visualization II (high dimensional data) | Fundamental visualization II |
 | 7    | Geospatial data and maps I | Geospatial data and maps I |
