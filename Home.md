@@ -10,3 +10,4 @@ Welcome to the dviz-course wiki!
 # Topics
 
 - [[Exploratory vs. explanatory visualization]]
+- [[Visualizing scale]]
