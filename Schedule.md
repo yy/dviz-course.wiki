@@ -5,7 +5,7 @@
 | 3    | (Labor day)                          | [Python visualization tools](https://github.com/yy/dviz-course/blob/master/w03-viztools/lab.md)           |
 | 4    | [Perception and design](https://github.com/yy/dviz-course/blob/master/w04-perception-design/class.md) | [Perception and design](https://github.com/yy/dviz-course/blob/master/w04-perception-design/lab.md) |
 | 5    | [Data and Fundamental visualization I (low dimensional data)](https://github.com/yy/dviz-course/blob/master/w05-fundamental-1/class.md) | [Fundamental visualization I](https://github.com/yy/dviz-course/blob/master/w05-fundamental-1/lab.md) |
-| 6    | Data and Fundamental visualization II (low dimensional data) | Fundamental visualization II |
+| 6    | [Data and Fundamental visualization II (low dimensional data)](https://github.com/yy/dviz-course/blob/master/w06-fundamental-2/class.md) | Fundamental visualization II |
 | 7    | Fundamental visualization III (high dimensional data) | Fundamental visualization III |
 | 8    | Geospatial data and maps I | Geospatial data and maps I |
 | 9  | **Midterm presentation**  | Web    |
