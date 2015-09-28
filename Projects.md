@@ -28,11 +28,12 @@ Here are some examples of Python exploratory data analysis projects. Most of the
 - [Apache log analysis with Pandas](http://nbviewer.ipython.org/github/koldunovn/nk_public_notebooks/blob/master/Apache_log.ipynb)
 
 ## Proposal (by 10/7)
-An one or two page document that contains:
+
+An one or two page document (it can be IPython notebook of course) that contains:
 
 - **Project title**
 - **Team members**
-- **Abstract**: what your project is about
+- **Abstract**: a brief summary of what your project is about
 - **Introduction**: why your project is important or interesting? why should we care? 
 - **Background and related work**: existing work that uses similar or relevant datasets or techniques that you envision to use.  
 - **Research questions and working hypotheses**: what do you want to know about the topic? What do you expect to see?
