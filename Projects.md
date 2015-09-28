@@ -13,6 +13,7 @@ Before your project, check out these advices:
  
 # Mid-term project
 
+## Proposal (by 10/7)
 An one or two page document that contains:
 
 - Project title
@@ -22,16 +23,13 @@ An one or two page document that contains:
 - Background and related work: existing work that uses similar or relevant datasets or techniques that you envision to use.  
 - Working hypothesis and research questions: what do you want to know about the topic? What do you expect to see?
 
-# Mid-term presentation 
+## Mid-term presentation (10/19)
 
-We will follow the Ignite format. You should have 20 slides and each slide will
-auto-advance every 15 seconds. You should submit the slides the day before the
-class. It should address
+We will follow the [Ignite format](https://en.wikipedia.org/wiki/Ignite_(event)). You should have 20 slides that auto-advance every 15 seconds. You should submit the slides the day before the class. It should address
 
-- Motivation (why is it interesting? why do you care?)
+- Motivation (why is it interesting? why should we care?)
 - Relevant existing work
-- Potential contribution (why and how does your project differ from prior work?)
-- Plan
+- Working hypothesis and research questions: what do you want to know about the topic? What do you expect to see?
 
 # Final project
 
