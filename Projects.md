@@ -13,6 +13,20 @@ Before your project, check out these advices:
  
 # Mid-term project
 
+## Some examples
+
+Here are some examples of Python exploratory data analysis projects. Most of them are pretty extensive and difficult match during the mid-term and thus your project will resemble scaled-down versions of these examples. 
+
+- [The Reddit map](http://opensource.datacratic.com/mtlpy50/)
+- [An example machine learning notebook](https://github.com/rhiever/Data-Analysis-and-Machine-Learning-Projects/blob/master/example-data-science-notebook/Example%20Machine%20Learning%20Notebook.ipynb)
+- [Kaggle Competition | Titanic Machine Learning from Disaster](http://nbviewer.ipython.org/github/agconti/kaggle-titanic/blob/master/Titanic.ipynb)
+- [SF drug geography](http://nbviewer.ipython.org/github/lmart999/GIS/blob/master/SF_GIS_Crime.ipynb)
+- [Getting started with GDELT](http://nbviewer.ipython.org/github/dmasad/GDELT_Intro/blob/master/Getting_Started_with_GDELT.ipynb) and [Mapping with GDELT](http://nbviewer.ipython.org/github/dmasad/GDELT_Intro/blob/master/GDELT_Mapping.ipynb)
+- [An exploratory statistical analysis of the 2014 World Cup Final](http://nbviewer.ipython.org/github/rjtavares/football-crunching/blob/master/notebooks/an%20exploratory%20data%20analysis%20of%20the%20world%20cup%20final.ipynb)
+- [Sun activity](http://nbviewer.ipython.org/gist/jhemann/4569783)
+- [Face Recognition on a subset of the Labeled Faces in the Wild dataset](http://nbviewer.ipython.org/github/ogrisel/notebooks/blob/master/Labeled%20Faces%20in%20the%20Wild%20recognition.ipynb)
+- [Apache log analysis with Pandas](http://nbviewer.ipython.org/github/koldunovn/nk_public_notebooks/blob/master/Apache_log.ipynb)
+
 ## Proposal (by 10/7)
 An one or two page document that contains:
 
