@@ -17,9 +17,12 @@ An one or two page document that contains:
 
 - Project title
 - Team members
-- Project description
-- Relevant literature and prior work
-- Proposal presentation (10/8-10/15)
+- Abstract: what your project is about
+- Introduction: why your project is important or interesting? why should we care? 
+- Background and related work: existing work that uses similar or relevant datasets or techniques that you envision to use.  
+- Working hypothesis and research questions: what do you want to know about the topic? What do you expect to see?
+
+# Mid-term presentation 
 
 We will follow the Ignite format. You should have 20 slides and each slide will
 auto-advance every 15 seconds. You should submit the slides the day before the
