@@ -4,13 +4,13 @@
 | 2 (8/31)  | [History and integrity](https://github.com/yy/dviz-course/blob/master/w02-history-integrity-review/class.md)                | [Python review and IPython notebook](https://github.com/yy/dviz-course/blob/master/w02-history-integrity-review/lab.md)   |
 | 3 (9/7)   | (Labor day)                          | [Python visualization tools](https://github.com/yy/dviz-course/blob/master/w03-viztools/lab.md)           |
 | 4 (9/14)  | [Perception and design](https://github.com/yy/dviz-course/blob/master/w04-perception-design/class.md) | [Perception and design](https://github.com/yy/dviz-course/blob/master/w04-perception-design/lab.md) |
-| 5 (9/21) | [Data and Fundamental visualization I (low dimensional data)](https://github.com/yy/dviz-course/blob/master/w05-fundamental-1/class.md) | [Fundamental visualization I](https://github.com/yy/dviz-course/blob/master/w05-fundamental-1/lab.md) |
-| 6 (9/28)  | [Data and Fundamental visualization II (low dimensional data)](https://github.com/yy/dviz-course/blob/master/w06-fundamental-2/class.md) | Fundamental visualization II |
-| 7 (10/5)  | Fundamental visualization III (high dimensional data) | Fundamental visualization III |
-| 8 (10/12) | Geospatial data and maps I | Geospatial data and maps I |
-| 9 (10/19) | **Midterm presentation**  | Web    |
-| 10 (10/26)| Geospatial data and maps II |Geospatial data and maps II|
-| 11 (11/2) | SVG and Javascript |SVG and Javascript|
+| 5 (9/21) | [Data and Fundamental visualization I (design principles, data, 1D)](https://github.com/yy/dviz-course/blob/master/w05-fundamental-1/class.md) | [Fundamental visualization I](https://github.com/yy/dviz-course/blob/master/w05-fundamental-1/lab.md) |
+| 6 (9/28)  | [Data and Fundamental visualization II (histogram)](https://github.com/yy/dviz-course/blob/master/w06-fundamental-2/class.md) | Fundamental visualization II |
+| 7 (10/5)  | Fundamental visualization III (log-scale) | Fundamental visualization III |
+| 8 (10/12) | Fundamental visualization IV (KDE, interpolation, 2D data) | Mid-term Hack session |
+| 9 (10/19) | **Midterm presentation**  | Fundamental visualization IV (KDE, interpolation, 2D data); Web |
+| 10 (10/26)| Geospatial data and maps I | SVG, Javascript |
+| 11 (11/2) | Geospatial data and maps II |Geospatial data and maps|
 | 12 (11/9) | Texts and maps | D3.js; Texts and maps|
 | 13 (11/16)| Graphs and trees | Graphs and trees|
 | 14 (11/23)| (Thaksgiving break) | (Thaksgiving break) |
