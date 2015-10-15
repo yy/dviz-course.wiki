@@ -42,11 +42,18 @@ An one or two page document (it can be IPython notebook of course) that contains
 
 ## Mid-term presentation (10/19)
 
-We will follow the [Ignite format](https://en.wikipedia.org/wiki/Ignite_(event)). You should have 20 slides that auto-advance every 15 seconds. You should submit the slides the day before the class. It should address
+We will follow the [Ignite format](https://en.wikipedia.org/wiki/Ignite_(event)). You should have 20 slides that [auto-advance every 15 seconds](https://support.office.com/en-us/article/Set-the-timing-and-speed-of-a-transition-c3c3c66f-4cca-4821-b8b9-7de0f3f6ead1). You should submit the slides the day before the class. It should address
 
 - Motivation (why is it interesting? why should we care?)
-- Relevant existing work
-- Working hypothesis and research questions: what do you want to know about the topic? What do you expect to see?
+- Relevant existing work and visualization techniques. 
+- Hypothesis and research questions: what do you want to know about the topic? What do you expect to see?
+- Results: various exploratory visualizations 
+- Insights: insights that you got from the visualizations
+- Future work: what would be interesting as the next step? 
+
+## Mid-term report (10/20)
+
+An IPython notebook (potentially multiple) that documents your motivation, relevant existing work, hypotheses, results, explanations, insights, and conclusion. It is **not** supposed to be a list of code blocks and results, it is supposed to be a full report that contains detailed introduction, explanation, and discussion (see the examples). 
 
 # Final project
 
