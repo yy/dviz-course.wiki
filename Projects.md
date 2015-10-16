@@ -57,6 +57,8 @@ An IPython notebook (potentially multiple) that documents your motivation, relev
 
 # Final project
 
+## Final project proposal 
+
 ## Final presentation 
 
 ## Final report 
