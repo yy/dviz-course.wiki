@@ -10,9 +10,9 @@
 | 8 (10/12) | Fundamental visualization IV (KDE, interpolation, 2D data) | Mid-term Hack session |
 | 9 (10/19) | **Midterm presentation**  | Fundamental visualization IV (KDE, interpolation, 2D data) |
 | 10 (10/26)| [Visualizing High dimensional data](https://github.com/yy/dviz-course/blob/master/w10-high-dim/class.md) | High dimensional data |
-| 11 (11/2) | Geospatial data and maps I | SVG, Javascript |
-| 12 (11/9) | Geospatial data and maps II |Geospatial data and maps |
-| 13 (11/16)| Texts and maps | D3.js; Texts and maps |
+| 11 (11/2) | Geospatial data and maps I | SVG, Javascript, and D3.js |
+| 12 (11/9) | Geospatial data and maps II | Maps |
+| 13 (11/16)| Texts and Graphs | Texts and graphs |
 | 14 (11/23)| (Thaksgiving break) | (Thaksgiving break) |
-| 15 (11/30)| Graphs and trees | Graphs and trees |
+| 15 (11/30)| Graphs II | Graphs and trees |
 | 16 (12/7) | Final project presentation | Final project presentation |
