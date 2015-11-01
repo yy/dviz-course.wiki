@@ -59,9 +59,33 @@ An IPython notebook (potentially multiple) that documents your motivation, relev
 
 Through the final project, you will create either of the following:
 
-- a sophisticated online explanatory visualization tool 
-- a detailed online article that use many explanatory visualizations (e.g. data journalism in NYT or 538.com)
-- or a research paper that extensively uses various visualization techniques. 
+1. a sophisticated online explanatory visualization tool 
+1. a detailed online article that use many explanatory visualizations (e.g. data journalism in NYT or 538.com)
+1. or a research paper that extensively uses various visualization techniques. 
+
+## Examples
+
+### Visualization tools
+
+- [Gapminder](http://www.gapminder.org/world/) - The visualization tool developed by Hans Rosling. 
+- [Racial dot map](http://demographics.coopercenter.org/DotMap/)
+- [Observatory of Economic Complexity](http://atlas.media.mit.edu/en/) 
+- [Pantheon](http://pantheon.media.mit.edu)
+
+These tools have been developed by professionals over several years and it will be impossible to develop something similar within several weeks. Yet, it is certainly possible to have a simple, useful prototype. 
+
+### Data journalism
+
+- [NYT: 2016 Endorsement primary](http://projects.fivethirtyeight.com/2016-endorsement-primary/)
+- [538: Lionel Messi is impossible](http://fivethirtyeight.com/features/lionel-messi-is-impossible/)
+- [NYT: Mapping Migration in the United States](http://www.nytimes.com/2014/08/16/upshot/mapping-migration-in-the-united-states-since-1900.html)
+    - [Where We Came From and Where We Went, State by State](http://www.nytimes.com/interactive/2014/08/13/upshot/where-people-in-each-state-were-born.html)
+- [NYT: How Birth Year Influences Political Views](http://www.nytimes.com/interactive/2014/07/08/upshot/how-the-year-you-were-born-influences-your-politics.html)
+- [NYT: How the Recession Reshaped the Economy, in 255 Charts](http://www.nytimes.com/interactive/2014/06/05/upshot/how-the-recession-reshaped-the-economy-in-255-charts.html)
+
+### Research
+
+Most examples in the mid-term project are applicable for the third category. 
 
 ## Final project proposal (11/9)
 
