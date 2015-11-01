@@ -89,8 +89,27 @@ Most examples in the mid-term project are applicable for the third category.
 
 ## Final project proposal (11/9)
 
+Similar to mid-term proposal, containing:
 
+- **Project title**
+- **Team members**
+- **Abstract**: a brief summary of what your project is about
+- **Introduction**: why your project is important or interesting? why should we care? 
+- **Background and related work**: existing work that uses similar or relevant datasets or techniques that you envision to use.  
+- **References**
 
-## Final presentation 
+But depending on the type of your project, you may want to have different sections:
 
-## Final report 
+- If you want to develop a visualization tool: describe data, explain why it is worthwhile to create a visualization tool for the data, show preliminary designs (e.g. sketches), and show preliminary analysis or visualizations. 
+- If you want to create an article powered by visualizations: summarize the main message, outline the document, show preliminary visualizations you have already created, and show some sketches of visualizations that you want to create. 
+- If you want to write a research article: write down research questions and hypotheses and show preliminary analyses. 
+
+Also don't be limited by these requirements. Add sections as necessary. 
+
+## SoIC Research symposium (12/4)
+
+## Final presentation (12/7, 12/9)
+
+Same format, but 10 minutes per team. 
+
+## Final report
