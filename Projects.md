@@ -57,7 +57,15 @@ An IPython notebook (potentially multiple) that documents your motivation, relev
 
 # Final project
 
-## Final project proposal 
+Through the final project, you will create either of the following:
+
+- a sophisticated online explanatory visualization tool 
+- a detailed online article that use many explanatory visualizations (e.g. data journalism in NYT or 538.com)
+- or a research paper that extensively uses various visualization techniques. 
+
+## Final project proposal (11/9)
+
+
 
 ## Final presentation 
 
