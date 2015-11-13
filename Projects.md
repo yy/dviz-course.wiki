@@ -108,6 +108,20 @@ Also don't be limited by these requirements. Add sections as necessary.
 
 ## SoIC Research symposium (12/4)
 
+> The School of Informatics and Computing will host the Fall Projects Symposium and Research Fair on Friday, December 4 from 10a-12p in the Informatics East lobby (students will set up and be judged by industry and alumni reps starting at 9a). 
+
+During the symposium, SOIC undergraduate and graduate students present their work in a poster format and demo their projects - which can be anything from a novel wearable to a mobile application to an interactive environment or visualization.  The public are invited to vote for a People's Choice Award acknowledging the best student team. The symposium culminates with an award ceremony where the best project from each class is recognized (as voted on by industry judges) and the overall People's Choice winners (as voted on by the public). 
+
+The aims of the symposium are to: 
+
+- Provide student participants with the opportunity to practice professional networking and presenting their work to professional and lay audiences.
+- Show IU, Bloomington, prospective students, and area companies how creative, talented, and capable SOIC students are.
+- Help the public understand how SOIC students, faculty, and staff contribute to the world.
+
+Research Fair
+We will hold the 1st SOIC Research Fair concurrently with the Fall Symposium. During the research fair, research groups will have the opportunity to present a poster by a  faculty/research assistant to discuss their research with interested undergraduate and graduate students. We will also (attempt) to get research opportunities in advance so students can get a handout about research experiences available in Spring 2016 and Summer 2016 (or even Fall 2016).
+
+
 ## Final presentation (12/7, 12/9)
 
 Same format, but 10 minutes per team. 
