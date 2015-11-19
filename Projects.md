@@ -65,6 +65,10 @@ Through the final project, you will create either of the following:
 
 ## Examples
 
+### From the last class
+
+- [human development index: A Brief Introduction](http://tzec.com/hdi/) by [Omar Sosa-Tzec](http://tzec.com/design.html)
+
 ### Visualization tools
 
 - [Gapminder](http://www.gapminder.org/world/) - The visualization tool developed by Hans Rosling. 
