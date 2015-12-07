@@ -129,4 +129,7 @@ Also don't be limited by these requirements. Add sections as necessary.
 
 Same format, but 10 minutes per team. 
 
-## Final report
+## Final report (12/18)
+
+Prepare two documents/notebook/webpage. One is the **final product**, such as your visualization tool, IPython notebooks, and your data-driven research article with visualizations. The other is **'process book'**, which shows how you have reached the final product by showing sketches, rationales about choosing a particular visualization technique over other alternatives, and failed attempts in the process. 
+
