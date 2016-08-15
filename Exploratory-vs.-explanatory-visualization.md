@@ -10,7 +10,7 @@ Although exploratory and explanatory visualizations have slightly different aims
 
 - [How the Recession Reshaped the Economy, in 255 Charts](http://www.nytimes.com/interactive/2014/06/05/upshot/how-the-recession-reshaped-the-economy-in-255-charts.html)
 - [The Fallen of World War II](http://www.fallen.io/ww2/)
-- [538: Katie Ledecky Is The Present And The Future Of Swimming](http://fivethirtyeight.com/features/katie-ledecky-is-the-present-and-the-future-of-swimming/
+- [538: Katie Ledecky Is The Present And The Future Of Swimming](http://fivethirtyeight.com/features/katie-ledecky-is-the-present-and-the-future-of-swimming/), [538: Lionel Messi Is Impossible](http://fivethirtyeight.com/features/lionel-messi-is-impossible/), [538: Stephen Curry Is The Revolution](http://fivethirtyeight.com/features/stephen-curry-is-the-revolution/)
 
 # Explorable explanations
 
