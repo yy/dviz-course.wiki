@@ -1,8 +1,16 @@
 Although exploratory and explanatory visualizations have slightly different aims—to discover hidden patterns vs. to communicate insights and messages in the data—good exploratory visualizations *explain* what is going on and good explanatory visualizations let people *explore* the ideas. 
 
-# Story telling with explanatory visualization
+# Examples
 
+## Exploratory visualizations
+
+- [Map of Reddit](http://opensource.datacratic.com/mtlpy50/)
+
+## Explanatory visualizations
+
+- [How the Recession Reshaped the Economy, in 255 Charts](http://www.nytimes.com/interactive/2014/06/05/upshot/how-the-recession-reshaped-the-economy-in-255-charts.html)
 - [The Fallen of World War II](http://www.fallen.io/ww2/)
+- [538: Katie Ledecky Is The Present And The Future Of Swimming](http://fivethirtyeight.com/features/katie-ledecky-is-the-present-and-the-future-of-swimming/
 
 # Explorable explanations
 
