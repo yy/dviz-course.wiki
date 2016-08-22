@@ -1,11 +1,21 @@
 # Resources
 
+## Datasets
+
+- [Awesome public datasets](https://github.com/caesar0301/awesome-public-datasets)
+- [Kaggle datasets](https://www.kaggle.com/datasets)
+- [FiveThirtyEight Datasets](https://github.com/fivethirtyeight/data)
+- [Google BigQuery Public Datasets](https://cloud.google.com/bigquery/public-data/)
+- https://www.data.gov/
+- [Quora: Where can I find large datasets open to the public?](https://www.quora.com/Where-can-I-find-large-datasets-open-to-the-public)
+- [AWS Public Data Sets](https://aws.amazon.com/public-data-sets/)
+
 ## Python stack
 
-### IPython notebook
+### Jupyter notebook
 
-- http://ipython.org/notebook.html
-- [A gallery of interesting IPython Notebooks](https://github.com/ipython/ipython/wiki/A-gallery-of-interesting-IPython-Notebooks) - a ton of examples!
+- http://jupyter.org
+- [A gallery of interesting Notebooks](https://github.com/ipython/ipython/wiki/A-gallery-of-interesting-IPython-Notebooks) - a ton of examples!
 
 ### Matplotlib
 
@@ -30,14 +40,14 @@
 - Online playgrounds
   - http://jsfiddle.net
   - http://phrogz.net/JS/d3-playground/
-- http://yyahnwiki.appspot.com/D3.js - a collection of resources 
+- http://yyahnwiki.appspot.com/D3.js - a collection of resources
 - http://bl.ocks.org/mbostock - a lot of examples by the creator of D3.js
-- http://bost.ocks.org/mike/ - Mike Bostock's homepage 
+- http://bost.ocks.org/mike/ - Mike Bostock's homepage
 
 ## Media, Forums, and Blogs about Visualization
 
 - Media
-  - http://fivethirtyeight.com 
+  - http://fivethirtyeight.com
     - [Data and code behind the stories and interactives at FiveThirtyEight](https://github.com/fivethirtyeight/data)
   - [NYT: Upshot](http://www.nytimes.com/upshot/?_r=0)
     - [The Upshot Is One Year Old Today. Here Are the Stories You Clicked the Most](http://www.nytimes.com/interactive/2015/04/22/upshot/happy-birthday-upshot.html)
