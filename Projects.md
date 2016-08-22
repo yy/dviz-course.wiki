@@ -45,6 +45,18 @@ them are pretty extensive but you can get the idea.
 - [You Draw It: How Family Income Predicts Children’s College Chances](http://www.nytimes.com/interactive/2015/05/28/upshot/you-draw-it-how-family-income-affects-childrens-college-chances.html)
 - [Money, Race and Success: How Your School District Compares](http://www.nytimes.com/interactive/2015/05/28/upshot/you-draw-it-how-family-income-affects-childrens-college-chances.html)
 - [Shipmap](https://www.shipmap.org/)
+- [NYT: Mapping Migration in the United States](http://www.nytimes.com/2014/08/16/upshot/mapping-migration-in-the-united-states-since-1900.html)
+    - [Where We Came From and Where We Went, State by State](http://www.nytimes.com/interactive/2014/08/13/upshot/where-people-in-each-state-were-born.html)
+
+### Politics
+
+- [538: 2016 Presidential Election forecast](http://projects.fivethirtyeight.com/2016-election-forecast/)
+- [NYT: 2016 Presidential Election forecast](http://www.nytimes.com/interactive/2016/upshot/presidential-polls-forecast.html?_r=0)
+- [NYT: How Birth Year Influences Political Views](http://www.nytimes.com/interactive/2014/07/08/upshot/how-the-year-you-were-born-influences-your-politics.html)
+
+### Sports
+
+- [538: Lionel Messi is impossible](http://fivethirtyeight.com/features/lionel-messi-is-impossible/)
 
 ### Algorithms, machine learning
 
@@ -60,9 +72,14 @@ them are pretty extensive but you can get the idea.
 
 - [human development index: A Brief Introduction](http://tzec.com/hdi/) by [Omar Sosa-Tzec](http://tzec.com/design.html)
 
-## Proposal (by 10/7)
+# Datasets
 
-An one or two page document (it can be IPython notebook of course) that contains:
+
+# Deliverables
+
+## Proposal (by )
+
+An one or two page document (it can be Jupyter notebook) that contains:
 
 - **Project title**
 - **Team members**
@@ -71,7 +88,7 @@ An one or two page document (it can be IPython notebook of course) that contains
 - **Background and related work**: existing work that uses similar or relevant datasets or techniques that you envision to use.  
 - **Research questions and working hypotheses**: what do you want to know about the topic? What do you expect to see?
 
-## Mid-term presentation (10/19)
+## Mid-term presentation ()
 
 We will follow the [Ignite format](https://en.wikipedia.org/wiki/Ignite_(event)). You should have 20 slides that [auto-advance every 15 seconds](https://support.office.com/en-us/article/Set-the-timing-and-speed-of-a-transition-c3c3c66f-4cca-4821-b8b9-7de0f3f6ead1). You should submit the slides the day before the class. It should address
 
@@ -82,28 +99,10 @@ We will follow the [Ignite format](https://en.wikipedia.org/wiki/Ignite_(event))
 - Insights: insights that you got from the visualizations
 - Future work: what would be interesting as the next step? 
 
-## Mid-term report (10/20)
+## Mid-term report ()
 
 An IPython notebook (potentially multiple) that documents your motivation, relevant existing work, hypotheses, results, explanations, insights, and conclusion. It is **not** supposed to be a list of code blocks and results, it is supposed to be a full report that contains detailed introduction, explanation, and discussion (see the examples). 
 
-
-### Visualization tools
-
-- [Gapminder](http://www.gapminder.org/world/) - The visualization tool developed by Hans Rosling. 
-- [Racial dot map](http://demographics.coopercenter.org/DotMap/)
-- [Observatory of Economic Complexity](http://atlas.media.mit.edu/en/) 
-- [Pantheon](http://pantheon.media.mit.edu)
-
-These tools have been developed by professionals over several years and it will be impossible to develop something similar within several weeks. Yet, it is certainly possible to have a simple, useful prototype. 
-
-### Data journalism
-
-- [NYT: 2016 Endorsement primary](http://projects.fivethirtyeight.com/2016-endorsement-primary/)
-- [538: Lionel Messi is impossible](http://fivethirtyeight.com/features/lionel-messi-is-impossible/)
-- [NYT: Mapping Migration in the United States](http://www.nytimes.com/2014/08/16/upshot/mapping-migration-in-the-united-states-since-1900.html)
-    - [Where We Came From and Where We Went, State by State](http://www.nytimes.com/interactive/2014/08/13/upshot/where-people-in-each-state-were-born.html)
-- [NYT: How Birth Year Influences Political Views](http://www.nytimes.com/interactive/2014/07/08/upshot/how-the-year-you-were-born-influences-your-politics.html)
-- [NYT: How the Recession Reshaped the Economy, in 255 Charts](http://www.nytimes.com/interactive/2014/06/05/upshot/how-the-recession-reshaped-the-economy-in-255-charts.html)
 
 ### Research
 
