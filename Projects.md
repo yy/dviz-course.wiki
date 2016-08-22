@@ -1,15 +1,13 @@
-You will complete two (midterm and final) projects. In the midterm project, you
-will perform *exploratory and hypothesis-driven analysis* of complex datasets.
-The specific datasets or types of questions will be discussed with Instructors.
-For the final project, you will create a webpage that extensively *explain and
-communicate* facts and insights that you found in a dataset (can be the dataset
-from the mid-term). 
+You will complete two (midterm and final) projects. There can be a continuation
+across the two. There can be roughly two types of projects: the first one is
+*exploratory and hypothesis driven analysis* with data visualization. The other
+is *explanatory visualization* that focuses on revealing and explaining a
+complex dataset. The first will be more likely based on the Python stack; the
+second will be more likely to be based on the web and D3.js. 
 
-# Readings about team project
+# What makes a team successful? 
 
-Before your project, check out these advices:
-
-- [What makes a group succeed](http://tuvalu.santafe.edu/~simon/hackathon-skills.pdf) by [Simon DeDeo](http://homes.soic.indiana.edu/sdedeo/)
+- [Making a successful team](
  
 # Mid-term project
 
