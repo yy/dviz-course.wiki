@@ -7,13 +7,17 @@ second will be more likely to be based on the web and D3.js.
 
 # What makes a team successful? 
 
+As we will have team-based projects, take a look at this page to read about 
+the factors that can make successful teams. 
+
 - [Making a successful team](https://github.com/yy/dviz-course/wiki/MakingASuccessfulTeam)
  
-# Mid-term project
+# Exploratory analysis projects 
 
-## Some examples
+## Examples
 
-Here are some examples of Python exploratory data analysis projects. Most of them are pretty extensive and difficult match during the mid-term and thus your project will resemble scaled-down versions of these examples. 
+Here are some examples of Python exploratory data analysis projects. Most of
+them are pretty extensive but you can get the idea. 
 
 - [The Reddit map](http://opensource.datacratic.com/mtlpy50/)
 - [An example machine learning notebook](https://github.com/rhiever/Data-Analysis-and-Machine-Learning-Projects/blob/master/example-data-science-notebook/Example%20Machine%20Learning%20Notebook.ipynb)
@@ -26,6 +30,35 @@ Here are some examples of Python exploratory data analysis projects. Most of the
 - [Sun activity](http://nbviewer.ipython.org/gist/jhemann/4569783)
 - [Face Recognition on a subset of the Labeled Faces in the Wild dataset](http://nbviewer.ipython.org/github/ogrisel/notebooks/blob/master/Labeled%20Faces%20in%20the%20Wild%20recognition.ipynb)
 - [Apache log analysis with Pandas](http://nbviewer.ipython.org/github/koldunovn/nk_public_notebooks/blob/master/Apache_log.ipynb)
+
+# Explanatory visualization projects
+
+## Examples
+
+### Society, health, and economy
+
+- [Racial dotmap](http://demographics.coopercenter.org/DotMap/index.html)
+- [Our world in data:Financing healthcare](https://ourworldindata.org/financing-healthcare/)
+- [How the Recession Reshaped the Economy, in 255 Charts](http://www.nytimes.com/interactive/2014/06/05/upshot/how-the-recession-reshaped-the-economy-in-255-charts.html)
+- [Where Are The Jobs?](http://www.robertmanduca.com/projects/jobs.html)
+- [Watch how the measles outbreak spreads when kids get vaccinated – and when they don't](http://www.theguardian.com/society/ng-interactive/2015/feb/05/-sp-watch-how-measles-outbreak-spreads-when-kids-get-vaccinated)
+- [You Draw It: How Family Income Predicts Children’s College Chances](http://www.nytimes.com/interactive/2015/05/28/upshot/you-draw-it-how-family-income-affects-childrens-college-chances.html)
+- [Money, Race and Success: How Your School District Compares](http://www.nytimes.com/interactive/2015/05/28/upshot/you-draw-it-how-family-income-affects-childrens-college-chances.html)
+- [Shipmap](https://www.shipmap.org/)
+
+### Algorithms, machine learning
+
+- [Visualizing Algorithms](https://bost.ocks.org/mike/algorithms/)
+- [A Visual Introduction to Machine Learning](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/)
+
+### History
+
+- [The fallen of WWII](http://www.fallen.io/ww2/)
+- [Charting culture](https://www.youtube.com/watch?v=4gIhRkCcD4U)
+
+### From the previous years
+
+- [human development index: A Brief Introduction](http://tzec.com/hdi/) by [Omar Sosa-Tzec](http://tzec.com/design.html)
 
 ## Proposal (by 10/7)
 
@@ -53,19 +86,6 @@ We will follow the [Ignite format](https://en.wikipedia.org/wiki/Ignite_(event))
 
 An IPython notebook (potentially multiple) that documents your motivation, relevant existing work, hypotheses, results, explanations, insights, and conclusion. It is **not** supposed to be a list of code blocks and results, it is supposed to be a full report that contains detailed introduction, explanation, and discussion (see the examples). 
 
-# Final project
-
-Through the final project, you will create either of the following:
-
-1. a sophisticated online explanatory visualization tool 
-1. a detailed online article that use many explanatory visualizations (e.g. data journalism in NYT or 538.com)
-1. or a research paper that extensively uses various visualization techniques. 
-
-## Examples
-
-### From the last class
-
-- [human development index: A Brief Introduction](http://tzec.com/hdi/) by [Omar Sosa-Tzec](http://tzec.com/design.html)
 
 ### Visualization tools
 
