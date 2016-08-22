@@ -10,7 +10,7 @@ second will be more likely to be based on the web and D3.js.
 As we will have team-based projects, take a look at this page to read about 
 the factors that can make successful teams. 
 
-- [Making a successful team](https://github.com/yy/dviz-course/wiki/MakingASuccessfulTeam)
+- [Making a successful team](https://github.com/yy/dviz-course/wiki/Making-a-Successful-Team)
  
 # Exploratory analysis projects 
 
