@@ -15,6 +15,7 @@
 ### Jupyter notebook
 
 - http://jupyter.org
+- http://yyahnwiki.appspot.com/Jupyter/notebook 
 - [A gallery of interesting Notebooks](https://github.com/ipython/ipython/wiki/A-gallery-of-interesting-IPython-Notebooks) - a ton of examples!
   - [The best IPython and Jupyter Notebooks](http://nb.bianp.net/sort/views/)
 
