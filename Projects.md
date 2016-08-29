@@ -12,7 +12,7 @@ the factors that can make successful teams.
 
 - [Making a successful team](https://github.com/yy/dviz-course/wiki/Making-a-Successful-Team)
 
-# Exploratory analysis projects
+# Analysis-focused projects
 
 ## Examples
 
@@ -31,7 +31,7 @@ them are pretty extensive but you can get the idea.
 - [Face Recognition on a subset of the Labeled Faces in the Wild dataset](http://nbviewer.ipython.org/github/ogrisel/notebooks/blob/master/Labeled%20Faces%20in%20the%20Wild%20recognition.ipynb)
 - [Apache log analysis with Pandas](http://nbviewer.ipython.org/github/koldunovn/nk_public_notebooks/blob/master/Apache_log.ipynb)
 
-# Explanatory visualization projects
+# Visualization-focused projects
 
 ## Examples
 
