@@ -15,6 +15,12 @@ More advices: [The Core Rules of Netiquette](http://www.sci.utah.edu/~miriah/cs6
 
 # Where to find visualizations?
 
+See [Resources](https://github.com/yy/dviz-course/wiki/Resources#media-forums-and-blogs-about-visualization).
+
+If you monitor several key places such as [538](http://fivethirtyeight.com) (they have [a lot of datasets and source code available](https://github.com/fivethirtyeight/data)), [NYT Upshot](http://www.nytimes.com/upshot/?_r=0), [Reddit: DataIsBeautiful](https://www.reddit.com/r/dataisbeautiful/), etc. You will be able to find many interesting visualizations. 
+
+You can look at also: 
+
 1. Scientific journals and conference proceedings
     1. http://www.nature.com/
     1. http://www.sciencemag.org/
@@ -22,10 +28,7 @@ More advices: [The Core Rules of Netiquette](http://www.sci.utah.edu/~miriah/cs6
     1. And many other journals and conferences (avoid examples from papers about data visualization)
 1. Newspapers and magazines
 1. Books
-1. The homepages of data visualization gurus
-1. ...
-
-See [Resources](https://github.com/yy/dviz-course/wiki/Resources#media-forums-and-blogs-about-visualization). If you monitor several big places such as [538](http://fivethirtyeight.com) (they have [a lot of datasets and source code available](https://github.com/fivethirtyeight/data)), [NYT Upshot](http://www.nytimes.com/upshot/?_r=0), [Reddit: DataIsBeautiful](https://www.reddit.com/r/dataisbeautiful/), etc. You will be able to find many interesting visualizations. 
+1. The homepages or Twitter of data visualization gurus
 
 # What and how should I write?
 
