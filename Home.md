@@ -9,3 +9,4 @@
 
 - [[Exploratory vs. explanatory visualization]]
 - [[Visualizing scale]]
+- [[Visualization topics]]
