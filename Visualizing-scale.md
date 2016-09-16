@@ -9,8 +9,10 @@ Sometimes, the whole point of the visualization is to communicate (inconceivably
 
 - [To Scale: The Solar System](https://vimeo.com/139407849)
 - [If the moon were only 1 pixel](http://joshworth.com/dev/pixelspace/pixelspace_solarsystem.html)
-
-
 - [The Biggest Stars in the Universe](https://www.youtube.com/watch?v=M4M6wlBjU38)
-
 - [A New Perspective on Cost of War](http://demonocracy.info/infographics/usa/cost_of_war/cost_of_war.html)
+
+# Xkcd
+
+- [Radiation dose chart](http://www.xkcd.com/radiation/)
+- [Earth Temperature Timeline](http://xkcd.com/1732/)
