@@ -15,4 +15,5 @@ Sometimes, the whole point of the visualization is to communicate (inconceivably
 # Xkcd
 
 - [Radiation dose chart](http://www.xkcd.com/radiation/)
+- [Money](http://xkcd.com/980/)
 - [Earth Temperature Timeline](http://xkcd.com/1732/)
