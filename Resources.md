@@ -62,6 +62,9 @@
   - [r/datsets](https://www.reddit.com/r/datasets/)
   - [Q &amp; A at Edward Tufte's website](http://www.edwardtufte.com/bboard/q-and-a?topic_id=1)
 
+- Podcast
+  - [Data stories](http://datastori.es/)
+
 - Blogs
   - http://flowingdata.com
   - http://www.informationisbeautiful.net
