@@ -5,8 +5,9 @@
 - [[Projects]]
 - [[Critiques]]
 
-# Topics
+# [[Visualization topics]]
 
 - [[Exploratory vs. explanatory visualization]]
 - [[Visualizing scale]]
-- [[Visualization topics]]
+- [[Music visualization]]
+- [[Sports visualization]]
