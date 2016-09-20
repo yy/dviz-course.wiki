@@ -17,3 +17,8 @@ Sometimes, the whole point of the visualization is to communicate (inconceivably
 - [Radiation dose chart](http://www.xkcd.com/radiation/)
 - [Money](http://xkcd.com/980/)
 - [Earth Temperature Timeline](http://xkcd.com/1732/)
+- [Tic-Tac-Toe](http://www.xkcd.com/832/)
+- [Height](http://www.xkcd.com/482/)
+- [Gravity wells](http://www.xkcd.com/681/)
+- [Lakes and oceans](http://www.xkcd.com/1040/)
+- [Spacecrafts](http://xkcd.com/1461/large/)
