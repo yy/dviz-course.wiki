@@ -9,5 +9,6 @@
 
 - [[Exploratory vs. explanatory visualization]]
 - [[Visualizing scale]]
+- [[Visualizing algorithms]]
 - [[Music visualization]]
 - [[Sports visualization]]
