@@ -7,18 +7,15 @@ second will be more likely to be based on the web and D3.js.
 
 # What makes a team successful?
 
-As we will have team-based projects, take a look at this page to read about
-the factors that can make successful teams.
-
-- [Making a successful team](https://github.com/yy/dviz-course/wiki/Making-a-Successful-Team)
+See [[Making a successful team]]/
 
 # Types of projects
 
-- [[Types of projects]]
+See [[Types of projects]].
 
 # Datasets
 
-See [Resources](https://github.com/yy/dviz-course/wiki/Resources).
+See [[Resources]].
 
 # Deliverables
 
