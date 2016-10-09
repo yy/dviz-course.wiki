@@ -1,4 +1,4 @@
-## Proposal (by 9/19)
+# Proposal (by 9/19)
 
 An one or two page document (it can be a Jupyter notebook) that contains:
 
@@ -9,7 +9,7 @@ An one or two page document (it can be a Jupyter notebook) that contains:
 - **Background and related work**: existing work that uses similar or relevant datasets or techniques that you envision to use.  
 - **Research questions and working hypotheses**: what do you want to know about the topic? What do you expect to see?
 
-## Mid-term presentation (10/17)
+# Mid-term presentation (10/17)
 
 We will follow the [Ignite format](https://en.wikipedia.org/wiki/Ignite_(event)). You should have 20 slides that [auto-advance every 15 seconds](https://support.office.com/en-us/article/Set-the-timing-and-speed-of-a-transition-c3c3c66f-4cca-4821-b8b9-7de0f3f6ead1). You should submit the slides the day before the class. It should address
 
@@ -20,7 +20,7 @@ We will follow the [Ignite format](https://en.wikipedia.org/wiki/Ignite_(event))
 - Insights: insights that you got from the visualizations
 - Future work: what would be interesting as the next step?
 
-## Mid-term report (10/19)
+# Mid-term report (10/19)
 
 A document that contains
 
@@ -35,7 +35,7 @@ A document that contains
 
 Several Jupyter notebook can accompany the report. They should **not** be a list of code blocks and results, it is supposed to be a full report that contains detailed introduction, explanation, and discussion (see the examples).
 
-## Final project proposal or progress report (10/31)
+# Final project proposal or progress report (10/31)
 
 If you choose to pursue a different project from mid-term, submit a similar proposal. If you continue to work on the same topic, submit a progress report, which is just a draft of
 final report (same format as the mid-term report).
@@ -48,7 +48,7 @@ Depending on the type of your project, you may want to have different sections:
 
 Also don't be limited by these requirements. Add sections as necessary.
 
-## SoIC Research symposium ()
+# SoIC Research symposium ()
 
 > The School of Informatics and Computing will host the Fall Projects Symposium and Research Fair on Friday, December 4 from 10a-12p in the Informatics East lobby (students will set up and be judged by industry and alumni reps starting at 9a).
 >
@@ -63,10 +63,10 @@ Also don't be limited by these requirements. Add sections as necessary.
 > Research Fair
 > We will hold the 1st SOIC Research Fair concurrently with the Fall Symposium. During the research fair, research > groups will have the opportunity to present a poster by a  faculty/research assistant to discuss their research with interested undergraduate and graduate students. We will also (attempt) to get research opportunities in advance so students can get a handout about research experiences available in Spring 2016 and Summer 2016 (or even Fall 2016).
 
-## Final presentation (12/5, 7)
+# Final presentation (12/5, 7)
 
 Same format, but 10 minutes per team.
 
-## Final report (12/12)
+# Final report (12/12)
 
 Prepare two documents/notebook/webpage. One is the **final product**, such as your visualization tool, IPython notebooks, and your data-driven research article with visualizations. The other is **'process book'**, which shows how you have reached the final product by showing sketches, rationales about choosing a particular visualization technique over other alternatives, and failed attempts in the process.
