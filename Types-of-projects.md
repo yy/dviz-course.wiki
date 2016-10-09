@@ -1,0 +1,61 @@
+# Analysis-focused projects
+
+## Examples
+
+Here are some examples of Python exploratory data analysis projects. Most of
+them are pretty extensive but you can get the idea.
+
+- [The Reddit map](http://opensource.datacratic.com/mtlpy50/)
+- [An example machine learning notebook](https://github.com/rhiever/Data-Analysis-and-Machine-Learning-Projects/blob/master/example-data-science-notebook/Example%20Machine%20Learning%20Notebook.ipynb)
+- [Kaggle Competition | Titanic Machine Learning from Disaster](http://nbviewer.ipython.org/github/agconti/kaggle-titanic/blob/master/Titanic.ipynb)
+- [The Traveling Salesperson Problem](http://nbviewer.ipython.org/url/norvig.com/ipython/TSPv3.ipynb)
+  - Check out [other notebooks of Peter Norvig](http://norvig.com/ipython/README.html)
+- [SF drug geography](http://nbviewer.ipython.org/github/lmart999/GIS/blob/master/SF_GIS_Crime.ipynb)
+- [Getting started with GDELT](http://nbviewer.ipython.org/github/dmasad/GDELT_Intro/blob/master/Getting_Started_with_GDELT.ipynb) and [Mapping with GDELT](http://nbviewer.ipython.org/github/dmasad/GDELT_Intro/blob/master/GDELT_Mapping.ipynb)
+- [538 Election Forecasting Model](https://github.com/jseabold/538model)
+- [An exploratory statistical analysis of the 2014 World Cup Final](http://nbviewer.ipython.org/github/rjtavares/football-crunching/blob/master/notebooks/an%20exploratory%20data%20analysis%20of%20the%20world%20cup%20final.ipynb)
+- [Sun activity](http://nbviewer.ipython.org/gist/jhemann/4569783)
+- [Face Recognition on a subset of the Labeled Faces in the Wild dataset](http://nbviewer.ipython.org/github/ogrisel/notebooks/blob/master/Labeled%20Faces%20in%20the%20Wild%20recognition.ipynb)
+- [Apache log analysis with Pandas](http://nbviewer.ipython.org/github/koldunovn/nk_public_notebooks/blob/master/Apache_log.ipynb)
+
+# Visualization-focused projects
+
+## Examples
+
+### Society, health, and economy
+
+- [Racial dotmap](http://demographics.coopercenter.org/DotMap/index.html)
+- [Our world in data:Financing healthcare](https://ourworldindata.org/financing-healthcare/)
+- [How the Recession Reshaped the Economy, in 255 Charts](http://www.nytimes.com/interactive/2014/06/05/upshot/how-the-recession-reshaped-the-economy-in-255-charts.html)
+- [Where Are The Jobs?](http://www.robertmanduca.com/projects/jobs.html)
+- [Watch how the measles outbreak spreads when kids get vaccinated – and when they don't](http://www.theguardian.com/society/ng-interactive/2015/feb/05/-sp-watch-how-measles-outbreak-spreads-when-kids-get-vaccinated)
+- [You Draw It: How Family Income Predicts Children’s College Chances](http://www.nytimes.com/interactive/2015/05/28/upshot/you-draw-it-how-family-income-affects-childrens-college-chances.html)
+- [Money, Race and Success: How Your School District Compares](http://www.nytimes.com/interactive/2015/05/28/upshot/you-draw-it-how-family-income-affects-childrens-college-chances.html)
+- [Shipmap](https://www.shipmap.org/)
+- [NYT: Mapping Migration in the United States](http://www.nytimes.com/2014/08/16/upshot/mapping-migration-in-the-united-states-since-1900.html)
+    - [Where We Came From and Where We Went, State by State](http://www.nytimes.com/interactive/2014/08/13/upshot/where-people-in-each-state-were-born.html)
+
+### Politics
+
+- [538: 2016 Presidential Election forecast](http://projects.fivethirtyeight.com/2016-election-forecast/)
+- [NYT: 2016 Presidential Election forecast](http://www.nytimes.com/interactive/2016/upshot/presidential-polls-forecast.html?_r=0)
+- [NYT: How Birth Year Influences Political Views](http://www.nytimes.com/interactive/2014/07/08/upshot/how-the-year-you-were-born-influences-your-politics.html)
+
+### Sports
+
+- [538: Lionel Messi is impossible](http://fivethirtyeight.com/features/lionel-messi-is-impossible/)
+- [538: Katie Ledecky Is The Present And The Future Of Swimming](http://fivethirtyeight.com/features/katie-ledecky-is-the-present-and-the-future-of-swimming/)
+
+### Algorithms, machine learning
+
+- [Visualizing Algorithms](https://bost.ocks.org/mike/algorithms/)
+- [A Visual Introduction to Machine Learning](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/)
+
+### History
+
+- [The fallen of WWII](http://www.fallen.io/ww2/)
+- [Charting culture](https://www.youtube.com/watch?v=4gIhRkCcD4U)
+
+### From the previous years
+
+- [human development index: A Brief Introduction](http://tzec.com/hdi/) by [Omar Sosa-Tzec](http://tzec.com/design.html)
