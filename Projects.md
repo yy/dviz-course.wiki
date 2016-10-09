@@ -98,7 +98,7 @@ We will follow the [Ignite format](https://en.wikipedia.org/wiki/Ignite_(event))
 - Motivation (why is it interesting? why should we care?)
 - Relevant existing work and visualization techniques.
 - Hypothesis and research questions: what do you want to know about the topic? What do you expect to see?
-- Results: various exploratory visualizations
+- Results
 - Insights: insights that you got from the visualizations
 - Future work: what would be interesting as the next step?
 
