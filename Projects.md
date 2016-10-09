@@ -7,7 +7,7 @@ second will be more likely to be based on the web and D3.js.
 
 # What makes a team successful?
 
-See [[Making a successful team]]/
+See [[Making a successful team]].
 
 # Types of projects
 
