@@ -12,3 +12,4 @@
 - [[Visualizing algorithms]]
 - [[Music visualization]]
 - [[Sports visualization]]
+- [[Politics visualization]]
