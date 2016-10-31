@@ -11,3 +11,6 @@
 - [Music animation machine](http://www.musanim.com/) 
 
 [![Bach, Toccata and Fugue in D minor, organ](https://img.youtube.com/vi/ATbMw6X3T40/0.jpg)](https://www.youtube.com/watch?v=ATbMw6X3T40)
+
+- [lightnote](http://www.lightnote.co) - basic music theory with interactive visualization and sonification. 
+
