@@ -7,7 +7,10 @@
 
 # [[Visualization topics]]
 
+- [[Visualization and perception]]
 - [[Exploratory vs. explanatory visualization]]
+
+
 - [[Visualizing scale]]
 - [[Visualizing algorithms]]
 - [[Music visualization]]
