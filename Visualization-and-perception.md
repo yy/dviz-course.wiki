@@ -1,0 +1,1 @@
+- [39 studies about human perception in 30 minutes](https://medium.com/@kennelliott/39-studies-about-human-perception-in-30-minutes-4728f9e31a73#.qto65cf1q)
