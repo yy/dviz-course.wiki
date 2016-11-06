@@ -1,4 +1,4 @@
-Anaconda supports [Virtual environments](https://realpython.com/blog/python/python-virtual-environments-a-primer/), which means we can create separate environments, and each can have its own Python version, packages, dependencies, etc. This can be very helpful to avoid path confusions and conflicts.
+Anaconda supports [virtual environments](https://realpython.com/blog/python/python-virtual-environments-a-primer/), which means we can create separate environments, and each can have its own Python version, packages, dependencies, etc. This can be very helpful to avoid path confusions and conflicts.
 
 The following is an example for creating a virtual environment. Type in the terminal:
 
