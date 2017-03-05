@@ -1,2 +1,0 @@
-- [[Music visualization]]
-- [[Visualizing scale]]
