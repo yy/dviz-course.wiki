@@ -5,18 +5,10 @@ is *explanatory visualization* that focuses on revealing and explaining a
 complex dataset. The first will be more likely based on the Python stack; the
 second will be more likely to be based on the web and D3.js.
 
-# What makes a team successful?
+- [[Project schedule and deliverables]]
 
-See [[Making a successful team]].
+# Advices and resources
 
-# Types of projects
-
-See [[Types of projects]].
-
-# Datasets
-
-See [[Resources]].
-
-# Project schedule and deliverables
-
-See [[Project schedule and deliverables]]
+1. [[Making a successful team]].
+1. [[Types of projects]].
+1. See [[Resources]] for datasets, etc. 
