@@ -2,7 +2,7 @@
 
 1. 9/19: [Project proposal](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#proposal) due
 2. 10/23: [Mid-term presentations](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#mid-term-presentation)
-3. 10/24: Mid-term report due
+3. 10/24: [Mid-term report](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#mid-term-report) due
 4. 10/30: Final project proposal or progress report due
 5. ?: SoIC Research Symposium
 6. 12/4 and 12/6: Final presentations
