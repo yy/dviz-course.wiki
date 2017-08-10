@@ -6,7 +6,7 @@
 4. 10/30: [Final project proposal or progress report](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#final-project-proposal-or-progress-report) due
 5. 12/?: [SoIC Research Symposium](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#soic-research-symposium)
 6. 12/4 and 12/6: [Final presentations](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#final-presentation)
-7. 12/12: Final paper due
+7. 12/12: [Final paper due](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#final-report)
 
 # General remarks on the project reports
 
