@@ -1,9 +1,4 @@
-You will complete two (midterm and final) projects. There can be a continuation
-across the two. There can be roughly two types of projects: the first one is
-*exploratory and hypothesis driven analysis* with data visualization. The other
-is *explanatory visualization* that focuses on revealing and explaining a
-complex dataset. The first will be more likely based on the Python stack; the
-second will be more likely to be based on the web and D3.js.
+You will complete two (midterm and final) projects. There can be two separate projects or a continuation. You can focus more on data analysis and statistical data visualization, or more on the narrative visualization. 
 
 - [[Project schedule and deliverables]]
 
