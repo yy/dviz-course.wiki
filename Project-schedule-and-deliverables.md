@@ -34,7 +34,7 @@ We will follow the [Ignite format](https://en.wikipedia.org/wiki/Ignite_(event))
 - Insights: insights that you got from the visualizations
 - Future work: what would be interesting as the next step?
 
-# Mid-term report (10/19)
+# Mid-term report (10/23)
 
 A document that contains
 
