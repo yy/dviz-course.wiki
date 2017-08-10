@@ -1,3 +1,17 @@
+# General remarks on the project reports
+
+The project reports are not just about the final results, but more about the paths you took to arrive at the point. For instance, if you use a visualization technique X, then it is very important that you can explain why you chose X over Y. 
+
+To show this, you want to:
+
+1. Provide thoughts and discussion about the types of data you have. For instance, what are the relevant columns and what types of data they are? Is it ordinal or nominal? Is it ratio of some kinds? Then what are the important factors to consider in visualizing it?
+
+2. Identify potential visualization techniques. You can also discuss in the context of existing work. Given the data types and the information you want to show, what can be candidate visualizations? What did others do for similar datasets?
+
+3. Discuss pros and cons of the techniques. For instance, you can show some data about portions of categories using a pie chart, stacked bar chart, etc. Given the characteristics of data you have, which ones are good and which ones are bad? For instance, if you have 30 categories, is the pie chart a option? Say, you want to use one of the cartogram techniques. What kinds of properties does each technique preserve and ignore? 
+
+4. Try out some candidates and document the process. Try them out, compare, and provide discussions. Document your failures and why they fail. Use fake data, small subsets, mock ups, and sketches to explore visualization techniques. 
+
 # Proposal (by 9/19)
 
 An one or two page document (it can be a Jupyter notebook) that contains:
