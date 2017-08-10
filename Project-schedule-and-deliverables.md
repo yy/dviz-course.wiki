@@ -1,3 +1,13 @@
+# Overview
+
+1. 9/19: Project proposal due
+2. 10/23: Mid-term presentations
+3. 10/24: Mid-term report due
+4. 10/30: Final project proposal or progress report due
+5. ?: SoIC Research Symposium
+6. 12/4 and 12/6: Final presentations
+7. 12/12: Final paper due
+
 # General remarks on the project reports
 
 The project reports are not just about the final results, but more about the paths you took to arrive at the point. For instance, if you use a visualization technique X, then it is very important that you can explain why you chose X over Y. 
@@ -12,7 +22,7 @@ To show this, you want to:
 
 4. Try out some candidates and document the process. Try them out, compare, and provide discussions. Document your failures and why they fail. Use fake data, small subsets, mock ups, and sketches to explore visualization techniques. 
 
-# Proposal (by 9/19)
+# Proposal
 
 An one or two page document (it can be a Jupyter notebook) that contains:
 
@@ -23,7 +33,7 @@ An one or two page document (it can be a Jupyter notebook) that contains:
 - **Background and related work**: existing work that uses similar or relevant datasets or techniques that you envision to use.  
 - **Research questions and working hypotheses**: what do you want to know about the topic? What do you expect to see?
 
-# Mid-term presentation (10/23)
+# Mid-term presentation 
 
 We will follow the [Ignite format](https://en.wikipedia.org/wiki/Ignite_(event)). You should have 20 slides that [auto-advance every 15 seconds](https://support.office.com/en-us/article/Set-the-timing-and-speed-of-a-transition-c3c3c66f-4cca-4821-b8b9-7de0f3f6ead1). You should submit the slides the day before the class. It should address
 
@@ -34,7 +44,7 @@ We will follow the [Ignite format](https://en.wikipedia.org/wiki/Ignite_(event))
 - Insights: insights that you got from the visualizations
 - Future work: what would be interesting as the next step?
 
-# Mid-term report (10/24)
+# Mid-term report 
 
 A document that contains
 
@@ -49,7 +59,7 @@ A document that contains
 
 Several Jupyter notebook can accompany the report. They should **not** be a list of code blocks and results, it is supposed to be a full report that contains detailed introduction, explanation, and discussion (see the examples).
 
-# Final project proposal or progress report (10/30)
+# Final project proposal or progress report 
 
 If you choose to pursue a different project from mid-term, submit a similar proposal. If you continue to work on the same topic, submit a progress report, which is just a draft of
 final report (same format as the mid-term report).
@@ -62,13 +72,14 @@ Depending on the type of your project, you may want to have different sections:
 
 Also don't be limited by these requirements. Add sections as necessary.
 
-# SoIC Research symposium (?)
+# SoIC Research symposium
 
+TBD
 
-# Final presentation (12/4, 6)
+# Final presentation
 
 Same format, but 10 minutes per team.
 
-# Final report (12/12)
+# Final report
 
 Prepare two documents/notebook/webpage. One is the **final product**, such as your visualization tool, IPython notebooks, and your data-driven research article with visualizations. The other is **'process book'**, which shows how you have reached the final product by showing sketches, rationales about choosing a particular visualization technique over other alternatives, and failed attempts in the process.
