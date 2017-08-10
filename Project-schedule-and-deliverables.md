@@ -1,6 +1,6 @@
 # Overview
 
-1. 9/19: Project proposal due
+1. 9/19: [Project proposal](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#proposal) due
 2. 10/23: Mid-term presentations
 3. 10/24: Mid-term report due
 4. 10/30: Final project proposal or progress report due
