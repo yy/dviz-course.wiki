@@ -24,7 +24,7 @@ To show this, you want to:
 
 # Proposal
 
-An one or two page document (it can be a Jupyter notebook) that contains:
+An one or two page document that contains:
 
 - **Project title**
 - **Team members**
