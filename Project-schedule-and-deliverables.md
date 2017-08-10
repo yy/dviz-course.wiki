@@ -23,7 +23,7 @@ An one or two page document (it can be a Jupyter notebook) that contains:
 - **Background and related work**: existing work that uses similar or relevant datasets or techniques that you envision to use.  
 - **Research questions and working hypotheses**: what do you want to know about the topic? What do you expect to see?
 
-# Mid-term presentation (10/17)
+# Mid-term presentation (10/23)
 
 We will follow the [Ignite format](https://en.wikipedia.org/wiki/Ignite_(event)). You should have 20 slides that [auto-advance every 15 seconds](https://support.office.com/en-us/article/Set-the-timing-and-speed-of-a-transition-c3c3c66f-4cca-4821-b8b9-7de0f3f6ead1). You should submit the slides the day before the class. It should address
 
