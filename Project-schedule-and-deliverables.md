@@ -82,8 +82,10 @@ TBD
 
 # Final presentation
 
-Same format, but 10 minutes (instead 5) per team.
+This may be replaced by SoIC Research Symposium.
+
+Same format as the [mid-term presentation](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#mid-term-presentation), but 10 minutes (instead 5) per team.
 
 # Final report
 
-Same format as the mid-term report. 
+Same format as the [mid-term report](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#mid-term-report). 
