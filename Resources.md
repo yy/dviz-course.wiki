@@ -47,7 +47,7 @@
 - http://bl.ocks.org/mbostock - a lot of examples by the creator of D3.js
 - http://bost.ocks.org/mike/ - Mike Bostock's homepage
 
-## Media, Forums, and Blogs about Visualization
+## Media, Forums, Blogs, and creators about Visualization
 
 - Media
   - http://fivethirtyeight.com
@@ -89,3 +89,6 @@
   - https://twitter.com/benbendc
   - https://twitter.com/IsabelMeirelles
   - https://twitter.com/JanWillemTulp
+
+- YouTube
+  - [3Blue1Brown](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw?&ab_channel=3Blue1Brown): A YouTube channel with amazing math visualizations and animations. 
