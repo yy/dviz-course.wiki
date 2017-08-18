@@ -27,4 +27,5 @@ YouTube is the preferred option to share your presentation. When you upload your
 This is not a recommended option. Other students cannot see the presentation and it takes lots of time downloading the videos from Canvas (Canvas sometimes fail to play the file properly). 
 
 
-- [officemix]: https://mix.office.com/en-us/Home
+
+[officemix]: https://mix.office.com/en-us/Home
