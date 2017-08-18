@@ -36,7 +36,9 @@ An one or two page document that contains:
 
 # Mid-term presentation 
 
-We will follow the [Ignite format](https://en.wikipedia.org/wiki/Ignite_(event)). You should have 20 slides that [auto-advance every 15 seconds](https://www.youtube.com/watch?v=pSzm6TLmKew), which means you need to think hard to make it compact and practice a lot. You should submit the slides the day before the class. It should address
+We will follow the [Ignite format](https://en.wikipedia.org/wiki/Ignite_(event)). You should have 20 slides that [auto-advance every 15 seconds](https://www.youtube.com/watch?v=pSzm6TLmKew), which means you need to think hard to make it compact and practice a lot. For the residential course, you should submit the slides the day before the class. If you are in online section, take a look at the following page: [[Recording and sharing your presentation]]. 
+
+Your presentation should address the following:
 
 - Motivation: why is it interesting? why should we care?
 - Relevant existing work and visualization techniques: what are the relevant existing visualizations?
@@ -82,7 +84,7 @@ TBD
 
 # Final presentation
 
-This may be replaced by SoIC Research Symposium.
+This may be replaced by SoIC Research Symposium for residential students. 
 
 Same format as the [mid-term presentation](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#mid-term-presentation), but 10 minutes (instead 5) per team.
 
