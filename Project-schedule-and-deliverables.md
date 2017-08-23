@@ -80,7 +80,14 @@ Also don't be limited by these requirements. Add sections as necessary.
 
 # SoIC Research symposium
 
-TBD
+- Date and place: Thursday, November 30, 2017; IMU Alumni Hall and Solarium
+- Register by: Friday, November 17, 2017
+- Schedule on November 30, 2017:
+  * 8am-3pm: Set up
+  * 2pm-3pm: External judging period
+  * 3pm-5pm: Open to the public
+  * 5pm-6pm: Award ceremony and dinner celebration
+- More info [here](https://wphomes.soic.indiana.edu/ksiek/fall-projects-and-research-symposium/)
 
 # Final presentation
 
