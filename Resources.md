@@ -20,14 +20,20 @@
 - [A gallery of interesting Notebooks](https://github.com/ipython/ipython/wiki/A-gallery-of-interesting-IPython-Notebooks) - a ton of examples!
   - [The best IPython and Jupyter Notebooks](http://nb.bianp.net/sort/views/)
 
-### Matplotlib
+### numpy 
 
-- http://matplotlib.org/
-- [A great matplotlib tutorial, part of the fantastic Lectures on Scientific Computing with Python by J.R. Johansson](http://nbviewer.ipython.org/github/jrjohansson/scientific-python-lectures/blob/master/Lecture-4-Matplotlib.ipynb)
+- http://www.numpy.org/
+- [numpy tutorial](https://docs.scipy.org/doc/numpy-dev/user/quickstart.html)
 
 ### Pandas
 
 - http://pandas.pydata.org/
+- [Pandas tutorial](https://pandas.pydata.org/pandas-docs/stable/tutorials.html)
+
+### Matplotlib
+
+- http://matplotlib.org/
+- [A great matplotlib tutorial, part of the fantastic Lectures on Scientific Computing with Python by J.R. Johansson](http://nbviewer.ipython.org/github/jrjohansson/scientific-python-lectures/blob/master/Lecture-4-Matplotlib.ipynb)
 
 ### Seaborn
 
