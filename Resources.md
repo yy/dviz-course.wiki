@@ -9,6 +9,7 @@
 - https://www.data.gov/
 - [Quora: Where can I find large datasets open to the public?](https://www.quora.com/Where-can-I-find-large-datasets-open-to-the-public)
 - [AWS Public Data Sets](https://aws.amazon.com/public-data-sets/)
+- [r/datasets](https://www.reddit.com/r/datasets/)
 
 ## Python stack
 
