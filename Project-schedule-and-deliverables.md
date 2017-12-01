@@ -55,8 +55,8 @@ A document that contains
 - Team members
 - Abstract: a brief summary of what your project is about. 
 - Introduction: why your project is important or interesting? why should we care?
-- Background and related work: existing work that uses similar or relevant datasets or techniques that you envision to use.
-- Research questions and working hypotheses: what do you want to know about the topic? What do you expect to see?
+- Background and related work: existing work that uses similar or relevant datasets or techniques that you envision to use. Provide critiques on existing visualizations. 
+- Research questions: what do you want to know about the topic? What do you expect to see?
 - Process: analysis of data, candidate visualization methods, failed experiments, why certain method did not work while others did, and so on
 - Results and insights: your visualizations, interpretations, and insights you got. 
 - Discussion, Conclusion, and Future work: what have you learned? what could be the next project?
