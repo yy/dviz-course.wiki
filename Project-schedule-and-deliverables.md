@@ -1,7 +1,7 @@
 # Overview
 
 1. TBD: [Project proposal](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#proposal) due
-1. TBD: (due date may change. Check Canvas): [SoIC Research Symposium](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#soic-research-symposium)
+course/wiki/Project-schedule-and-deliverables#soic-research-symposium)
 1. TBD: [Final presentations](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#final-presentation)
 1. TBD: [Final paper due](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#final-report)
 
@@ -10,7 +10,7 @@
 2. TBD: [Mid-term presentations](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#mid-term-presentation)
 3. TBD: [Mid-term report](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#mid-term-report) due
 1. TBD: [Final project proposal or progress report](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#final-project-proposal-or-progress-report) due
-
+1. TBD: (due date may change. Check Canvas): [SoIC Research Symposium](https://github.com/yy/dviz-
 -->
 
 # General remarks on the project reports
