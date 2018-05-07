@@ -38,6 +38,7 @@ An one or two page document that contains:
 - Research questions and working hypotheses: what do you want to know about the topic? What do you expect to see?
 - References
 
+<!--
 # Mid-term presentation 
 
 We will follow the [Ignite format](https://en.wikipedia.org/wiki/Ignite_(event)). You should have 20 slides that [auto-advance every 15 seconds](https://www.youtube.com/watch?v=pSzm6TLmKew), which means you need to think hard to make it compact and practice a lot. For the residential course, you should submit the slides the day before the class. If you are in online section, take a look at the following page: [[Recording and sharing your presentation]]. 
@@ -93,12 +94,39 @@ Also don't be limited by these requirements. Add sections as necessary.
   * 5pm-6pm: Award ceremony and dinner celebration
 - More info [here](https://wphomes.soic.indiana.edu/ksiek/fall-projects-and-research-symposium/)
 
+-->
+
 # Final presentation
 
 This may be replaced by SoIC Research Symposium for residential students. 
 
-Same format as the [mid-term presentation](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#mid-term-presentation), but 10 minutes (instead 5) per team.
+For the residential section, we will follow the [Ignite format](https://en.wikipedia.org/wiki/Ignite_(event)). You should have 40 slides that [auto-advance every 15 seconds](https://www.youtube.com/watch?v=pSzm6TLmKew), which means you need to think hard to make it compact and practice. For the residential course, you should submit the slides the day before the class. 
+
+If you are in online section, take a look at the following page: [[Recording and sharing your presentation]]. You are encourage to make the presentation short and sweet, using the Ignite format. 
+
+Your presentation should address the following:
+
+- Motivation: why is it interesting? why should we care?
+- Relevant existing work and visualization techniques: what are the relevant existing visualizations?
+- Hypothesis and research questions: what do you want to know about the topic? What do you expect to see?
+- Results: what have you found? how do you visualize your results?
+- Insights: what kinds of insights did you get from the visualizations?
+- Future work: what would be interesting as the next step?
 
 # Final report
 
 Same format as the [mid-term report](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#mid-term-report). 
+A document that contains
+
+- Project title
+- Team members
+- Abstract: a brief summary of what your project is about. 
+- Introduction: why your project is important or interesting? why should we care?
+- Background and related work: existing work that uses similar or relevant datasets or techniques that you envision to use. Provide critiques on existing visualizations. 
+- Research questions: what do you want to know about the topic? What do you expect to see?
+- Process: analysis of data, candidate visualization methods, failed experiments, why certain method did not work while others did, and so on
+- Results and insights: your visualizations, interpretations, and insights you got. 
+- Discussion, Conclusion, and Future work: what have you learned? what could be the next project?
+- References
+
+The report can be accompanied by Jupyter notebooks that are well-documented (e.g. see [Peter Norvig's notebooks](http://norvig.com/ipython/) or good Kaggle exploratory data visualization kernels).
