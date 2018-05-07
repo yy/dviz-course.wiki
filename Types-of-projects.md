@@ -1,5 +1,7 @@
 # Analysis-focused projects
 
+A very nice to do this type of project is to pick a [Kaggle](https://www.kaggle.com/) dataset or competition and create an exploratory data visualization [kernel](https://www.kaggle.com/kernels). 
+
 ## Examples
 
 Here are some examples of Python exploratory data analysis projects. Most of
