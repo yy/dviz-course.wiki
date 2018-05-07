@@ -1,3 +1,5 @@
+**This is not up-to-date**. 
+
 | Week       | Lecture                                                                                                                                | Lab                                                                                                                     |
 | ------     | --------------------------------------                                                                                                 | --------------------------------------                                                                                  |
 | 1 (8/22)   | [Introduction](https://github.com/yy/dviz-course/blob/master/w01-intro/class.md)                                                       | [Visualization tools and Python stack](https://github.com/yy/dviz-course/blob/master/w01-intro/lab.md)                  |
