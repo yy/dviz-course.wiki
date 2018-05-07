@@ -1,9 +1,8 @@
 # Overview
 
-1. TBD: [Project proposal](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#proposal) due
-course/wiki/Project-schedule-and-deliverables#soic-research-symposium)
-1. TBD: [Final presentations](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#final-presentation)
-1. TBD: [Final paper due](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#final-report)
+1. [Project proposal](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#proposal)
+1. [Final presentations](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#final-presentation)
+1. [Final paper](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#final-report)
 
 <!--
 
