@@ -1,6 +1,6 @@
 Some major project types that you can consider:
 
-- [Data analysis]()
+- [Data analysis](https://github.com/yy/dviz-course/wiki/Types-of-projects#data-analysis)
 - [Revelatory data visualization]()
 - [Explanatory visualization]()
 
@@ -85,4 +85,3 @@ Here are other cool visualizations in that sort:
 - [Mike Bostock: Visualizing Algorithms](https://bost.ocks.org/mike/algorithms/)
 - [Seeing theory](http://students.brown.edu/seeing-theory/basic-probability/index.html)
 - [Attacking discrimination with smarter machine learning](https://research.google.com/bigpicture/attacking-discrimination-in-ml/)
-
