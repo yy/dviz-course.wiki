@@ -20,7 +20,9 @@ them are pretty extensive but you can get the idea.
 - [Face Recognition on a subset of the Labeled Faces in the Wild dataset](http://nbviewer.ipython.org/github/ogrisel/notebooks/blob/master/Labeled%20Faces%20in%20the%20Wild%20recognition.ipynb)
 - [Apache log analysis with Pandas](http://nbviewer.ipython.org/github/koldunovn/nk_public_notebooks/blob/master/Apache_log.ipynb)
 
-# Visualization-focused projects
+# Revealing insights into data
+
+The idea is visualizing underlying data as clearly as possible to elucidate your message. Sometimes the data is rather simple, but simply visualizing the data can be an amazing visualization project. 
 
 ## Examples
 
@@ -61,3 +63,21 @@ them are pretty extensive but you can get the idea.
 ### From the previous years
 
 - [human development index: A Brief Introduction](http://tzec.com/hdi/) by [Omar Sosa-Tzec](http://tzec.com/design.html)
+
+
+# Explanatory visualization 
+
+Visualization and animation can unravel complex concepts and procedures, and people have been trying to tap into this power. 
+
+## Examples
+
+A good example would be [3Blue1Brown](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw)'s amazing mathematics videos (made with [his own software](https://github.com/3b1b/manim)). 
+
+Here are other cool visualizations in that sort:
+
+- [r2d3:A visual introduction to machine learning](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/)
+- [Mike Bostock: Visualizing Algorithms](https://bost.ocks.org/mike/algorithms/)
+- [Seeing theory](http://students.brown.edu/seeing-theory/basic-probability/index.html)
+- [Attacking discrimination with smarter machine learning](https://research.google.com/bigpicture/attacking-discrimination-in-ml/)
+
+
