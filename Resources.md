@@ -54,7 +54,13 @@
 - http://bl.ocks.org/mbostock - a lot of examples by the creator of D3.js
 - http://bost.ocks.org/mike/ - Mike Bostock's homepage
 
-## Media, Forums, Blogs, and creators about Visualization
+## People, Media, Forums, Blogs, and creators about Visualization
+
+- People
+  - Jeffrey Heer: https://homes.cs.washington.edu/~jheer/
+  - Mike Bostock: https://bost.ocks.org/mike/
+  - Jake Vanderplas: http://vanderplas.com
+  - Jason Davies: https://www.jasondavies.com
 
 - Media
   - http://fivethirtyeight.com
