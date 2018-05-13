@@ -4,6 +4,8 @@ Some major project types that you can consider:
 - [Revelatory data visualization](https://github.com/yy/dviz-course/wiki/Types-of-projects#revelatory-data-visualization)
 - [Explanatory visualization](https://github.com/yy/dviz-course/wiki/Types-of-projects#explanatory-visualization)
 
+See also http://yyahnwiki.appspot.com/Visualization_projects
+
 # Data analysis
 
 A very nice to do this type of project is to pick a [Kaggle](https://www.kaggle.com/) dataset or competition and create an exploratory data visualization [kernel](https://www.kaggle.com/kernels). 
