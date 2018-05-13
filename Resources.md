@@ -63,6 +63,7 @@ See also http://yyahnwiki.appspot.com/Information_visualization
   - Mike Bostock: https://bost.ocks.org/mike/
   - Jake Vanderplas: http://vanderplas.com
   - Jason Davies: https://www.jasondavies.com
+  - Tamara Munzner: [homepage](http://www.cs.ubc.ca/~tmm/) | [IAmA](https://www.reddit.com/r/dataisbeautiful/comments/3ihcib/i_am_here_to_talk_about_the_science_behind/)
 
 - Media
   - http://fivethirtyeight.com
