@@ -59,7 +59,7 @@ See also http://yyahnwiki.appspot.com/Information_visualization
 ## People, Media, Forums, Blogs, and creators about Visualization
 
 - People
-  - Jeffrey Heer: https://homes.cs.washington.edu/~jheer/
+  - Jeffrey Heer: [Homepage](https://homes.cs.washington.edu/~jheer/) | [Twitter](https://twitter.com/jeffrey_heer)
   - Mike Bostock: https://bost.ocks.org/mike/
   - Jake Vanderplas: http://vanderplas.com
   - Jason Davies: https://www.jasondavies.com
@@ -92,9 +92,7 @@ See also http://yyahnwiki.appspot.com/Information_visualization
 
 - Twitter
   - https://twitter.com/DataIsBeautiful (r/DataIsBeautiful)
-  - https://twitter.com/tamaramunzner
   - https://twitter.com/flowingdata
-  - https://twitter.com/jeffrey_heer
   - https://twitter.com/mbostock
   - https://twitter.com/kimay
   - https://twitter.com/blprnt
