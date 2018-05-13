@@ -13,6 +13,7 @@ A very nice to do this type of project is to pick a [Kaggle](https://www.kaggle.
 Here are some examples of Python exploratory data analysis projects. Most of
 them are pretty extensive but you can get the idea.
 
+- [An example machine learning notebook](https://github.com/rhiever/Data-Analysis-and-Machine-Learning-Projects/blob/master/example-data-science-notebook/Example%20Machine%20Learning%20Notebook.ipynb) by [Randal S. Olson](http://www.randalolson.com)
 - [The Reddit map](http://opensource.datacratic.com/mtlpy50/)
 - [An example machine learning notebook](https://github.com/rhiever/Data-Analysis-and-Machine-Learning-Projects/blob/master/example-data-science-notebook/Example%20Machine%20Learning%20Notebook.ipynb)
 - [Kaggle Competition | Titanic Machine Learning from Disaster](http://nbviewer.ipython.org/github/agconti/kaggle-titanic/blob/master/Titanic.ipynb)
