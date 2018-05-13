@@ -53,11 +53,6 @@ The idea is visualizing underlying data as clearly as possible to elucidate your
 - [538: Lionel Messi is impossible](http://fivethirtyeight.com/features/lionel-messi-is-impossible/)
 - [538: Katie Ledecky Is The Present And The Future Of Swimming](http://fivethirtyeight.com/features/katie-ledecky-is-the-present-and-the-future-of-swimming/)
 
-### Algorithms, machine learning
-
-- [Visualizing Algorithms](https://bost.ocks.org/mike/algorithms/)
-- [A Visual Introduction to Machine Learning](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/)
-
 ### History
 
 - [The fallen of WWII](http://www.fallen.io/ww2/)
