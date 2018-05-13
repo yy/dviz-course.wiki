@@ -12,7 +12,7 @@ Sometimes, the whole point of the visualization is to communicate (inconceivably
 - [The Biggest Stars in the Universe](https://www.youtube.com/watch?v=M4M6wlBjU38)
 - [A New Perspective on Cost of War](http://demonocracy.info/infographics/usa/cost_of_war/cost_of_war.html)
 
-# Xkcd
+# Xkcd's direct visualizations
 
 - [Radiation dose chart](http://www.xkcd.com/radiation/)
 - [Money](http://xkcd.com/980/)
@@ -22,3 +22,7 @@ Sometimes, the whole point of the visualization is to communicate (inconceivably
 - [Gravity wells](http://www.xkcd.com/681/)
 - [Lakes and oceans](http://www.xkcd.com/1040/)
 - [Spacecrafts](http://xkcd.com/1461/large/)
+
+# Others
+
+- [538: gun deaths](https://fivethirtyeight.com/features/gun-deaths)
