@@ -15,7 +15,6 @@ them are pretty extensive but you can get the idea.
 
 - [An example machine learning notebook](https://github.com/rhiever/Data-Analysis-and-Machine-Learning-Projects/blob/master/example-data-science-notebook/Example%20Machine%20Learning%20Notebook.ipynb) by [Randal S. Olson](http://www.randalolson.com)
 - [The Reddit map](http://opensource.datacratic.com/mtlpy50/)
-- [An example machine learning notebook](https://github.com/rhiever/Data-Analysis-and-Machine-Learning-Projects/blob/master/example-data-science-notebook/Example%20Machine%20Learning%20Notebook.ipynb)
 - [Kaggle Competition | Titanic Machine Learning from Disaster](http://nbviewer.ipython.org/github/agconti/kaggle-titanic/blob/master/Titanic.ipynb)
 - [The Traveling Salesperson Problem](http://nbviewer.ipython.org/url/norvig.com/ipython/TSPv3.ipynb)
   - Check out [other notebooks of Peter Norvig](http://norvig.com/ipython/README.html)
