@@ -35,7 +35,7 @@ An one or two page document that contains:
 - Abstract: a brief summary of what your project is about. 
 - Introduction: why your project is important or interesting? why should we care?
 - Background and related work: existing work that uses similar or relevant datasets or techniques that you envision to use.
-- Research questions and working hypotheses: what do you want to know about the topic? What do you expect to see?
+- Research questions, hypotheses, or objectives: what do you want to know about the topic? What do you expect to see?
 - References
 
 <!--
@@ -47,7 +47,7 @@ Your presentation should address the following:
 
 - Motivation: why is it interesting? why should we care?
 - Relevant existing work and visualization techniques: what are the relevant existing visualizations?
-- Hypothesis and research questions: what do you want to know about the topic? What do you expect to see?
+- Hypothesis, research questions, or objectives: what do you want to know about the topic? What do you expect to see?
 - Results: what have you found? how do you visualize your results?
 - Insights: what kinds of insights did you get from the visualizations?
 - Future work: what would be interesting as the next step?
@@ -61,7 +61,7 @@ A document that contains
 - Abstract: a brief summary of what your project is about. 
 - Introduction: why your project is important or interesting? why should we care?
 - Background and related work: existing work that uses similar or relevant datasets or techniques that you envision to use. Provide critiques on existing visualizations. 
-- Research questions: what do you want to know about the topic? What do you expect to see?
+- Research questions, hypothesis, or objectives: what do you want to know about the topic? What do you expect to see?
 - Process: analysis of data, candidate visualization methods, failed experiments, why certain method did not work while others did, and so on
 - Results and insights: your visualizations, interpretations, and insights you got. 
 - Discussion, Conclusion, and Future work: what have you learned? what could be the next project?
@@ -108,7 +108,7 @@ Your presentation should address the following:
 
 - Motivation: why is it interesting? why should we care?
 - Relevant existing work and visualization techniques: what are the relevant existing visualizations?
-- Hypothesis and research questions: what do you want to know about the topic? What do you expect to see?
+- Hypothesis, research questions, or objectives: what do you want to know about the topic? What do you expect to see?
 - Results: what have you found? how do you visualize your results?
 - Insights: what kinds of insights did you get from the visualizations?
 - Future work: what would be interesting as the next step?
@@ -123,7 +123,7 @@ A document that contains
 - Abstract: a brief summary of what your project is about. 
 - Introduction: why your project is important or interesting? why should we care?
 - Background and related work: existing work that uses similar or relevant datasets or techniques that you envision to use. Provide critiques on existing visualizations. 
-- Research questions: what do you want to know about the topic? What do you expect to see?
+- Research questions, hypothesis, or objectives: what do you want to know about the topic? What do you expect to see?
 - Process: analysis of data, candidate visualization methods, failed experiments, why certain method did not work while others did, and so on
 - Results and insights: your visualizations, interpretations, and insights you got. 
 - Discussion, Conclusion, and Future work: what have you learned? what could be the next project?
