@@ -1,8 +1,8 @@
 Some major project types that you can consider:
 
 - [Data analysis](https://github.com/yy/dviz-course/wiki/Types-of-projects#data-analysis)
-- [Revelatory data visualization]()
-- [Explanatory visualization]()
+- [Revelatory data visualization](https://github.com/yy/dviz-course/wiki/Types-of-projects#revelatory-data-visualization)
+- [Explanatory visualization](https://github.com/yy/dviz-course/wiki/Types-of-projects#explanatory-visualization)
 
 # Data analysis
 
