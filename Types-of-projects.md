@@ -36,7 +36,6 @@ The idea is visualizing underlying data as clearly as possible to elucidate your
 - [Our world in data:Financing healthcare](https://ourworldindata.org/financing-healthcare/)
 - [How the Recession Reshaped the Economy, in 255 Charts](http://www.nytimes.com/interactive/2014/06/05/upshot/how-the-recession-reshaped-the-economy-in-255-charts.html)
 - [Where Are The Jobs?](http://www.robertmanduca.com/projects/jobs.html)
-- [Watch how the measles outbreak spreads when kids get vaccinated – and when they don't](http://www.theguardian.com/society/ng-interactive/2015/feb/05/-sp-watch-how-measles-outbreak-spreads-when-kids-get-vaccinated)
 - [You Draw It: How Family Income Predicts Children’s College Chances](http://www.nytimes.com/interactive/2015/05/28/upshot/you-draw-it-how-family-income-affects-childrens-college-chances.html)
 - [Money, Race and Success: How Your School District Compares](http://www.nytimes.com/interactive/2015/05/28/upshot/you-draw-it-how-family-income-affects-childrens-college-chances.html)
 - [Shipmap](https://www.shipmap.org/)
@@ -85,3 +84,4 @@ Here are other cool visualizations in that sort:
 - [Attacking discrimination with smarter machine learning](https://research.google.com/bigpicture/attacking-discrimination-in-ml/)
 - [The Traveling Salesperson Problem](http://nbviewer.jupyter.org/url/norvig.com/ipython/TSP.ipynb)
   - Check out [other notebooks of Peter Norvig](http://norvig.com/ipython/README.html)
+- [Watch how the measles outbreak spreads when kids get vaccinated – and when they don't](http://www.theguardian.com/society/ng-interactive/2015/feb/05/-sp-watch-how-measles-outbreak-spreads-when-kids-get-vaccinated)
