@@ -1,5 +1,7 @@
 # Resources
 
+See also http://yyahnwiki.appspot.com/Information_visualization
+
 ## Datasets
 
 - [Awesome public datasets](https://github.com/caesar0301/awesome-public-datasets)
