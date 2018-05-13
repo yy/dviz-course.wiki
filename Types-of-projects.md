@@ -1,4 +1,10 @@
-# Analysis-focused projects
+Some major project types that you can consider:
+
+- [Data analysis]()
+- [Revelatory data visualization]()
+- [Explanatory visualization]()
+
+# Data analysis
 
 A very nice to do this type of project is to pick a [Kaggle](https://www.kaggle.com/) dataset or competition and create an exploratory data visualization [kernel](https://www.kaggle.com/kernels). 
 
@@ -20,7 +26,7 @@ them are pretty extensive but you can get the idea.
 - [Face Recognition on a subset of the Labeled Faces in the Wild dataset](http://nbviewer.ipython.org/github/ogrisel/notebooks/blob/master/Labeled%20Faces%20in%20the%20Wild%20recognition.ipynb)
 - [Apache log analysis with Pandas](http://nbviewer.ipython.org/github/koldunovn/nk_public_notebooks/blob/master/Apache_log.ipynb)
 
-# Revealing insights into data
+# Revelatory data visualization
 
 The idea is visualizing underlying data as clearly as possible to elucidate your message. Sometimes the data is rather simple, but simply visualizing the data can be an amazing visualization project. 
 
@@ -79,5 +85,4 @@ Here are other cool visualizations in that sort:
 - [Mike Bostock: Visualizing Algorithms](https://bost.ocks.org/mike/algorithms/)
 - [Seeing theory](http://students.brown.edu/seeing-theory/basic-probability/index.html)
 - [Attacking discrimination with smarter machine learning](https://research.google.com/bigpicture/attacking-discrimination-in-ml/)
-
 
