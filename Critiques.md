@@ -26,3 +26,25 @@ You can look at also:
 1. Books
 1. The homepages or Twitter of data visualization gurus
 
+# What and how should I write?
+
+## Critique 
+
+See [[Critique examples]]. 
+
+Good critiques contain the following elements: 
+
+1. **Overview -- What the visualization is about**: a brief overview of the data, objective, and techniques of the visualization
+1. **Explanation of data**: What kinds of datasets are used in the visualization? Is it a time series, categorical, geospatial, network, or something else? How many dimensions does the visualization use? How about the credibility of the dataset?
+1. **Explanation of visualization techniques**: what kinds of visualization methods are used? Does it use histogram? or scatterplot? 
+1. **Effectiveness of the visualization**: does the visualization achieve its objective well? Which methods do or do not work? Why? Are there better ways to visualize the same information? 
+1. **Integrity of the visualization**: does it distort data or make use of perceptual biases to give wrong impression? are there any biases that can be corrected by employing other ways to visualize the data?
+1. **Design**: how well/badly is it designed? Why? Is it engaging? Can there be improvements?
+
+## Comments 
+
+Good comments are informative, thought-provoking, or insightful. Be polite and positive, and always try to add something to the discussion. Feel free to express your feeling about the visualization — "I love this visualization!!!" — but also write more thoughtful comments. Most comments will fall into one of the following categories:
+
+1. **Information**: you may provide relevant facts, other data, or visualizations (e.g. "there is another visualization that is based on the same dataset. They used a completely different set of methods and ..."). 
+2. **Question**: you may ask interesting and thought-provoking questions about the visualization (e.g. "Given these other potential choices of visualization methods x, y, and z -- that are perfectly suitable for this dataset -- are there special reasons to use method A?")
+3. **Analysis**: you may provide further analysis on the visualization techniques or dataset (e.g. "another little technique that is used in this part of the visualization is ... This is an effective way because ..."). 
