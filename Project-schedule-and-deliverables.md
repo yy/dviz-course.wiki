@@ -115,7 +115,6 @@ Your presentation should address the following:
 
 # Final report
 
-Same format as the [mid-term report](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#mid-term-report). 
 A document that contains
 
 - Project title
