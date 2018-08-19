@@ -1,6 +1,6 @@
 - [[Project schedule and deliverables]]
 
-Create your group in the [canvas project group page](https://iu.instructure.com/courses/1718880/groups#). 
+Create your group in the Canvas project group page. 
 
 # Advices and resources
 
