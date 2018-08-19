@@ -1,6 +1,5 @@
 # Main
 
-- [[Schedule]]
 - [[Resources]]
 - [[Projects]]
 - [[Critiques]]
