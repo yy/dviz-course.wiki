@@ -3,6 +3,7 @@
 - [[Resources]]
 - [[Projects]]
 - [[Critiques]]
+- [[Setup]]
 
 # Visualization topics
 
