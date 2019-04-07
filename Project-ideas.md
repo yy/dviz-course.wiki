@@ -1,0 +1,12 @@
+These are some random ideas that may be fun to pursue. 
+
+# Quantified self
+
+- Now there exist many apps that display personal data. For instance, Apple Health or Strava visualizes your heart rate during the exercise session. It would be interesting to write a critique on some of these visualizations and create an 'improved' visualizations that address the shortcomings of existing ones. 
+
+- The data from yourself would be interesting for you and you can try various visualizations of your personal data. Even a simple heart rate dataset can be interesting [when combined with other information](https://www.reddit.com/r/Damnthatsinteresting/comments/a2ilsd/im_an_orchestra_conductor_tonight_i_wore_a_heart/?st=JP7VMEV3&sh=67ac5f44). 
+
+# Maps
+
+- An interactive (or animated) visualization that reveals how each map projection distorts reality. For instance, [this visualization on Mercator projection](https://www.reddit.com/r/dataisbeautiful/comments/9nkhkz/animating_the_mercator_projection_to_the_true/?st=JN6P6XCZ&sh=23e9b352) shows how much Mercator projection distorts the area. An improved version of this or more general visualization for other projections would be interesting. 
+
