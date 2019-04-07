@@ -23,9 +23,3 @@
 - [[Music visualization]]
 - [[Sports visualization]]
 - [[Politics visualization]]
-
-# Issues in Installing & Running Codes
-
-## SpaCy 
-
-- [["Creating a shortcut link for 'en' didn't work (maybe you don't have admin permissions?), ..."]]
