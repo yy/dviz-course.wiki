@@ -20,6 +20,7 @@
 - [[Visualizing mathematics and statistics]]
 - [[Visualizing scale]]
 - [[Visualizing algorithms]]
+- [[Visualizing uncertainty]]
 - [[Music visualization]]
 - [[Sports visualization]]
 - [[Politics visualization]]
