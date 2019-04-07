@@ -10,7 +10,7 @@ When it asks you questions, type in "y".
 
 After the installation finishes, you can activate the virtual environment by:
 
-    source activate dviz (replace `dviz` by the name you chose).
+    source activate dviz 
 
 Then you can start a Jupyter notebook from there. 
 
