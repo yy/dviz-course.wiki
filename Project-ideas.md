@@ -10,3 +10,6 @@ These are some random ideas that may be fun to pursue.
 
 - An interactive (or animated) visualization that reveals how each map projection distorts reality. For instance, [this visualization on Mercator projection](https://www.reddit.com/r/dataisbeautiful/comments/9nkhkz/animating_the_mercator_projection_to_the_true/?st=JN6P6XCZ&sh=23e9b352) shows how much Mercator projection distorts the area. An improved version of this or more general visualization for other projections would be interesting. 
 
+# Music
+
+- There are lots of interesting datasets and visualizations for music. See [[Music visualization]]. 
