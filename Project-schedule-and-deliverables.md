@@ -89,16 +89,18 @@ Also don't be limited by these requirements. Add sections as necessary.
 
 (For residential students, this may be replaced by SICE Research Symposium)
 
-For the residential section, we will follow the [Ignite format](https://en.wikipedia.org/wiki/Ignite_(event)). You should have 40 slides that [auto-advance every 15 seconds](https://www.youtube.com/watch?v=pSzm6TLmKew), which means you need to think hard to make it compact and practice. For the residential course, you should submit the slides the day before the class. 
+Follow the [Ignite format](https://en.wikipedia.org/wiki/Ignite_(event)). Create 40 slides that [auto-advance every 15 seconds](https://www.youtube.com/watch?v=pSzm6TLmKew), which means you need to tinker carefully and practice multiple times. 
 
-If you are in the online section, take a look at the following page: [[Recording and sharing your presentation]]. You are encouraged to make the presentation short and sweet, using the Ignite format. 
+For the residential course, please submit your slides the day before the class. 
+
+If you are in the online section, take a look at the following page: [[Recording and sharing your presentation]]. 
 
 Your presentation should address the following:
 
 - Motivation: why is it interesting? why should we care?
-- Relevant existing work and visualization techniques: what are the relevant existing visualizations?
-- Hypothesis, research questions, or objectives: what do you want to know about the topic? What do you expect to see?
-- Results: what have you found? how do you visualize your results?
+- Relevant existing work and visualization techniques: what are the relevant existing visualizations on this topic? What are the relevant visualization techniques for your data?
+- Research questions or objectives: what do you want to investigate? What do you expect to see? What do you plan to create?
+- Results: what have you found? What are your visualization results? What do you see from your visualizations?
 - Insights: what kinds of insights did you get from the visualizations?
 - Future work: what would be interesting as the next step?
 
@@ -109,9 +111,10 @@ A document that contains
 - Project title
 - Team members
 - Abstract: a brief summary of what your project is about. 
-- Introduction: why your project is important or interesting? why should we care?
-- Background and related work: existing work that uses similar or relevant datasets or techniques that you envision to use. Provide critiques on existing visualizations. 
-- Research questions, hypothesis, or objectives: what do you want to know about the topic? What do you expect to see?
+- Introduction (motivation, background, and objectives)
+  - why your project is important or interesting? why should we care? 
+  - Show existing work that uses similar or relevant datasets or techniques that you envision to use. Provide critiques on existing visualizations. 
+  - What did you want to investigate? What did you expect to see? What are the objectives?
 - Process: analysis of data, candidate visualization methods, failed experiments, why certain method did not work while others did, and so on
 - Results and insights: your visualizations, interpretations, and insights you got. 
 - Discussion, Conclusion, and Future work: what have you learned? what could be the next project?
