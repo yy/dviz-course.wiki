@@ -2,6 +2,10 @@ Algorithms and other computational methods are often difficult to understand bec
 
 - https://bost.ocks.org/mike/algorithms/
 
+# Algorithms and data structures
+
+- [Union-find data structure](https://observablehq.com/@bryangingechen/union-find-data-structure)
+
 # Machine learning
 
 - [A Visual Introduction to Machine Learning](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/)
