@@ -98,7 +98,7 @@ Also don't be limited by these requirements. Add sections as necessary.
 
 # Final presentation
 
-This may be replaced by SoIC Research Symposium for residential students. 
+(For residential students, this may be replaced by SoIC Research Symposium)
 
 For the residential section, we will follow the [Ignite format](https://en.wikipedia.org/wiki/Ignite_(event)). You should have 40 slides that [auto-advance every 15 seconds](https://www.youtube.com/watch?v=pSzm6TLmKew), which means you need to think hard to make it compact and practice. For the residential course, you should submit the slides the day before the class. 
 
