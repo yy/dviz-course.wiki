@@ -10,6 +10,12 @@ These are some random ideas that may be fun to pursue.
 
 - An interactive (or animated) visualization that reveals how each map projection distorts reality. For instance, [this visualization on Mercator projection](https://www.reddit.com/r/dataisbeautiful/comments/9nkhkz/animating_the_mercator_projection_to_the_true/?st=JN6P6XCZ&sh=23e9b352) shows how much Mercator projection distorts the area. An improved version of this or more general visualization for other projections would be interesting. 
 
+# Explorables
+
+Explorables are usually interactive visualizations of mathematical or computational models where you can explore the model by playing with parameters and watching how they change the behaviors of the models. You can find some interesting models, algorithms, or equations and create a nice explorable. See also [[Visualizing mathematics and statistics]] and [[Visualizing algorithms]]. 
+
+- http://www.complexity-explorables.org/explorables/
+
 # Music
 
 - There are lots of interesting datasets and visualizations for music. See [[Music visualization]]. 
