@@ -2,7 +2,7 @@ These are some random ideas that may be fun to pursue.
 
 # Quantified self
 
-- Now there exist many apps that display personal data. For instance, Apple Health or Strava visualizes your heart rate during the exercise session. It would be interesting to write a critique on some of these visualizations and create an 'improved' visualizations that address the shortcomings of existing ones. 
+- Now there exist many apps that display personal data. For instance, Apple Health or Strava visualizes your heart rate during the exercise session. It would be interesting to write a critique on some of these visualizations (for instance, there are lots of issues with Apple Health's visualizations) and create an 'improved' visualizations that address the shortcomings of existing ones. 
 
 - The data from yourself would be interesting for you and you can try various visualizations of your personal data. Even a simple heart rate dataset can be interesting [when combined with other information](https://www.reddit.com/r/Damnthatsinteresting/comments/a2ilsd/im_an_orchestra_conductor_tonight_i_wore_a_heart/?st=JP7VMEV3&sh=67ac5f44). 
 
