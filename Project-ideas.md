@@ -12,9 +12,11 @@ These are some random ideas that may be fun to pursue.
 
 # Explorables
 
-Explorables are usually interactive visualizations of mathematical or computational models where you can explore the model by playing with parameters and watching how they change the behaviors of the models. You can find some interesting models, algorithms, or equations and create a nice explorable. See also [[Visualizing mathematics and statistics]] and [[Visualizing algorithms]]. 
+Explorables are usually interactive visualizations of mathematical or computational models where you can explore the model by playing with parameters and watching how they change the behaviors of the models. You can find some interesting models, algorithms, or equations and create a nice explorable. See [[Visualizing mathematics and statistics]], [[Visualizing algorithms]], and http://www.complexity-explorables.org/explorables/
 
-- http://www.complexity-explorables.org/explorables/
+- Map equation is a very nice framework for detecting network communities. The visualization was written in Flash: http://www.mapequation.org/apps/MapDemo.html  Translating this into Javascript can be a nice project. 
+
+- [Link community detection](https://www.nature.com/articles/nature09182) is a method for detecting highly overlapping communities. There was an interactive visualization written in Flex. Translating this into Javascript can be a nice project. 
 
 # Music
 
