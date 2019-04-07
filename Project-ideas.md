@@ -19,3 +19,7 @@ Explorables are usually interactive visualizations of mathematical or computatio
 # Music
 
 - There are lots of interesting datasets and visualizations for music. See [[Music visualization]]. 
+
+# Statistics
+
+- Visualizing uncertainties: There have been some attempts to visualize the uncertainty in the data. For instance, [this map visualization](https://www.urban.org/urban-wire/explaining-uncertainty-poverty-rates) animates many resampled results to show the uncertainty in the data. [This technique](https://medium.com/@uwdata/value-suppressing-uncertainty-palettes-426130122ce9) uses ambiguous colors. See also [[Visualizing uncertainty]].  
