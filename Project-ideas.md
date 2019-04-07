@@ -8,7 +8,9 @@ These are some random ideas that may be fun to pursue.
 
 # Maps
 
-- An interactive (or animated) visualization that reveals how each map projection distorts reality. For instance, [this visualization on Mercator projection](https://www.reddit.com/r/dataisbeautiful/comments/9nkhkz/animating_the_mercator_projection_to_the_true/?st=JN6P6XCZ&sh=23e9b352) shows how much Mercator projection distorts the area. An improved version of this or more general visualization for other projections would be interesting. 
+- Map projections: An interactive (or animated) visualization that reveals how each map projection distorts reality. For instance, [this visualization on Mercator projection](https://www.reddit.com/r/dataisbeautiful/comments/9nkhkz/animating_the_mercator_projection_to_the_true/?st=JN6P6XCZ&sh=23e9b352) shows how much Mercator projection distorts the area. An improved version of this or more general visualization for other projections would be interesting. 
+
+- Weather maps: there are nice examples of wind maps: http://hint.fm/wind/ and https://earth.nullschool.net. Can there be other real-time weather patterns that can be visualized?
 
 # Explorables
 
@@ -17,6 +19,8 @@ Explorables are usually interactive visualizations of mathematical or computatio
 - Map equation is a very nice framework for detecting network communities. The visualization was written in Flash: http://www.mapequation.org/apps/MapDemo.html  Translating this into Javascript can be a nice project. 
 
 - [Link community detection](https://www.nature.com/articles/nature09182) is a method for detecting highly overlapping communities. There was an interactive visualization written in Flex. Translating this into Javascript can be a nice project. 
+
+- It is quite difficult to understand how Deep Neural Networks work. Using visualization to study what and how they learn would be fascinating. 
 
 # Music
 
