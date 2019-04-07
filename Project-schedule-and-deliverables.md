@@ -83,26 +83,15 @@ Depending on the type of your project, you may want to have different sections:
 
 Also don't be limited by these requirements. Add sections as necessary.
 
-# SoIC Research symposium
-
-- Date and place: Thursday, November 30, 2017; IMU Alumni Hall and Solarium
-- Register by: Friday, November 17, 2017
-- Schedule on November 30, 2017:
-  * 8am-3pm: Set up
-  * 2pm-3pm: External judging period
-  * 3pm-5pm: Open to the public
-  * 5pm-6pm: Award ceremony and dinner celebration
-- More info [here](https://wphomes.soic.indiana.edu/ksiek/fall-projects-and-research-symposium/)
-
 -->
 
 # Final presentation
 
-(For residential students, this may be replaced by SoIC Research Symposium)
+(For residential students, this may be replaced by SICE Research Symposium)
 
 For the residential section, we will follow the [Ignite format](https://en.wikipedia.org/wiki/Ignite_(event)). You should have 40 slides that [auto-advance every 15 seconds](https://www.youtube.com/watch?v=pSzm6TLmKew), which means you need to think hard to make it compact and practice. For the residential course, you should submit the slides the day before the class. 
 
-If you are in online section, take a look at the following page: [[Recording and sharing your presentation]]. You are encourage to make the presentation short and sweet, using the Ignite format. 
+If you are in the online section, take a look at the following page: [[Recording and sharing your presentation]]. You are encouraged to make the presentation short and sweet, using the Ignite format. 
 
 Your presentation should address the following:
 
