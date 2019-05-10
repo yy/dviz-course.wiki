@@ -1,11 +1,10 @@
-# Anaconda
+# Python environments and packages
 
-- [[Create and manage virtual environments with Anaconda]]
-
-# Package Installation & Usage FAQ
-
+- [[Anaconda]]
 - [[Basemap]]
 - [[spaCy]]
+
+
 
 
 
