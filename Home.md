@@ -1,9 +1,7 @@
-# Main
-
+- [[Setup]]
 - [[Resources]]
 - [[Projects]]
 - [[Critiques]]
-- [[Setup]]
 
 # Visualization topics
 
