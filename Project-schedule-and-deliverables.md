@@ -31,7 +31,7 @@ To show this, you want to:
 An one or two page document that contains:
 
 - Project title
-- Team members
+- Team members (1 - 3 people. 4 max, but keep in mind that more is expected of a larger team) 
 - Abstract: a brief summary of what your project is about. 
 - Introduction (motivation, background, and objectives): why your project is important or interesting? why should we care? You should also review and discuss the relevant existing work. They may be relevant thanks to many reasons, including topic, datasets, techniques, messages, etc. 
 - Research questions or objectives: what do you want to do about your topic? What do you expect to see? Or what kinds of visualizations do you want to produce?
