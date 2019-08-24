@@ -28,14 +28,14 @@ To show this, you want to:
 
 # Proposal
 
-An one or two page document that contains:
+A short (2-4 pages) document that contains:
 
 - Project title
-- Team members (1 - 3 people. 4 max, but keep in mind that more is expected of a larger team) 
+- Team members (1-4 people; keep in mind that a larger team is expected to do much more than a smaller one) 
 - Abstract: a brief summary of what your project is about. 
-- Introduction (motivation, background, and objectives): why your project is important or interesting? why should we care? You should also review and discuss the relevant existing work (visualizations). They may be relevant thanks to many reasons, including topics, datasets, techniques, messages, etc. Since this course is about visualization, you should review the existing relevant visualizations. 
-- Research questions or objectives: what do you want to do about your topic? What do you expect to see? Or what kinds of visualizations do you want to produce?
-- Datasets and methods: Have you identified the dataset? How does it look like? What kinds of visualization methods do you plan to apply? Why?
+- Introduction (motivation, background, and objectives): Why your project is important or interesting? Why should we care? Provide convincing motivation. You should also review and discuss relevant existing visualizations. *You can always, always find a lot of relevant work*. They may be relevant with respect to various aspects, including topics, datasets, messages, techniques, and so on. Since this course is about visualization, you should review the existing relevant visualizations. 
+- Questions or objectives: What kinds of visualizations do you want to create? What do you want to see from the data? 
+- Datasets and methods: Have you identified the dataset? If you haven't I'd strongly encourage you to reconsider your project. Obtaining and cleaning datasets can take a long time. What does it look like? What kinds of visualization methods do you plan to apply? Why?
 - References
 
 <!--
