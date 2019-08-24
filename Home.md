@@ -9,7 +9,7 @@
 
 - [[Visualization and perception]]
 
-## Objectives
+## Types of visualizations
 
 - [[Exploratory vs. explanatory visualization]]
 
