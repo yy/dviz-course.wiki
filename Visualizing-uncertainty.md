@@ -5,5 +5,6 @@
 
 # Methods
 
+- [[Error bar]]
 - [Using resampling and animation](https://www.urban.org/urban-wire/explaining-uncertainty-poverty-rates)
 - [Using ambiguous colors](https://medium.com/@uwdata/value-suppressing-uncertainty-palettes-426130122ce9)
