@@ -12,6 +12,10 @@ These are some random ideas that may be fun to pursue.
 
 - Weather maps: there are nice examples of wind maps: http://hint.fm/wind/ and https://earth.nullschool.net. Can there be other real-time weather patterns that can be visualized?
 
+# Environment
+
+One of the IU's grand challenge projects is "Prepared for Environmental Change". They are dealing with large datasets about environmental changes, including wildlife, farming, climates, and so on. If you are interested in, take a look at their research projects (https://eri.iu.edu/understand/research-projects/index.html) and contact Justin Peters at <jppeters@iu.edu>. YY will also be happy to discuss. 
+
 # Explorables
 
 Explorables are usually interactive visualizations of mathematical or computational models where you can explore the model by playing with parameters and watching how they change the behaviors of the models. You can find some interesting models, algorithms, or equations and create a nice explorable. See [[Visualizing mathematics and statistics]], [[Visualizing algorithms]], and http://www.complexity-explorables.org/explorables/
