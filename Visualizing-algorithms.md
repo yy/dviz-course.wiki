@@ -10,4 +10,5 @@ Algorithms and other computational methods are often difficult to understand bec
 
 - [A Visual Introduction to Machine Learning](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/)
 - http://playground.tensorflow.org/ - "Tinker With a Neural Network Right Here in Your Browser."
-- [How to visualize decision trees](https://explained.ai/decision-tree-viz/index.html)
+- https://explained.ai
+    - [How to visualize decision trees](https://explained.ai/decision-tree-viz/index.html)
