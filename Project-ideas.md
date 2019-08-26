@@ -26,9 +26,7 @@ Explorables are usually interactive visualizations of mathematical or computatio
 
 - It is quite difficult to understand how Deep Neural Networks work. Using visualization to study what and how they learn would be fascinating. 
 
-# Music
 
-- There are lots of interesting datasets and visualizations for music. See [[Music visualization]] for inspiration.  
 
 # Math and Statistics
 
@@ -39,4 +37,10 @@ Explorables are usually interactive visualizations of mathematical or computatio
 
 See [[Visualizing algorithms]]. You can create a (interactive) website that visually explains a complex algorithm step by step. 
 
+# Music
+
+- There are lots of interesting datasets and visualizations for music. See [[Music visualization]] for inspiration.  
+
 # Sports 
+
+See [[Sports visualization]]
