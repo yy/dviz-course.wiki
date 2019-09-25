@@ -12,6 +12,7 @@ See also http://yyahnwiki.appspot.com/Information_visualization
 - [Quora: Where can I find large datasets open to the public?](https://www.quora.com/Where-can-I-find-large-datasets-open-to-the-public)
 - [AWS Public Data Sets](https://aws.amazon.com/public-data-sets/)
 - [r/datasets](https://www.reddit.com/r/datasets/)
+- ["Data is plural" newsletter](https://tinyletter.com/data-is-plural) and [archive](https://docs.google.com/spreadsheets/d/1wZhPLMCHKJvwOkP4juclhjFgqIY8fQFMemwKL2c64vk/edit#gid=0)
 
 ## Python stack
 
