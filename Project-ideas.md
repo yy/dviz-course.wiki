@@ -12,6 +12,8 @@ These are some random ideas that may be fun to pursue.
 
 - Weather maps: there are nice examples of wind maps: http://hint.fm/wind/ and https://earth.nullschool.net. Can there be other real-time weather patterns that can be visualized?
 
+- Visualizing UN peacekeeping actions: https://peacekeeping.un.org/en/peacekeeping-master-open-datasets
+
 # Environment
 
 One of the IU's grand challenge projects is "Prepared for Environmental Change". They are dealing with large datasets about environmental changes, including wildlife, farming, climates, and so on. If you are interested in, take a look at their research projects (https://eri.iu.edu/understand/research-projects/index.html) and contact Justin Peters at <jppeters@iu.edu>. YY will also be happy to discuss. 
