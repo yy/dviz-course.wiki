@@ -42,10 +42,17 @@ Explorables are usually interactive visualizations of mathematical or computatio
 
 See [[Visualizing algorithms]]. You can create a (interactive) website that visually explains a complex algorithm step by step. 
 
-# Music
+# Culture 
+
+## Music
 
 - There are lots of interesting datasets and visualizations for music. See [[Music visualization]] for inspiration.  
+
+## Movie
+
+- Analysis of Bollywood movies: https://github.com/pncnmnp/TIMDB/
 
 # Sports 
 
 See [[Sports visualization]]
+
