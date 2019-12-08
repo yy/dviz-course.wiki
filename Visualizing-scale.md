@@ -20,7 +20,7 @@ Sometimes, the whole point of the visualization is to communicate (inconceivably
 - [Tic-Tac-Toe](http://www.xkcd.com/832/)
 - [Height](http://www.xkcd.com/482/)
 - [Gravity wells](http://www.xkcd.com/681/)
-- [Lakes and oceans](http://www.xkcd.com/1040/)
+- [Lakes and oceans](http://www.xkcd.com/1040/) also see [The Deep Sea](https://neal.fun/deep-sea)
 - [Spacecrafts](http://xkcd.com/1461/large/)
 
 # Others
