@@ -17,6 +17,9 @@ These are some random ideas that may be fun to pursue.
 - Visualizing earthquakes. [This visualization of 2011 Japan earthquakes](https://www.youtube.com/watch?v=NSBjEvPH2j4) can be inspiring. 
   - [Mexico earthquake dataset](https://www.nature.com/articles/s41597-019-0234-z)
 
+- [Mapping America’s wicked weather and deadly disasters](https://www.washingtonpost.com/graphics/2019/national/mapping-disasters/) - beautiful rendering of high-resolution weather data. 
+
+
 # Environment
 
 One of the IU's grand challenge projects is "Prepared for Environmental Change". They are dealing with large datasets about environmental changes, including wildlife, farming, climates, and so on. If you are interested in, take a look at their research projects (https://eri.iu.edu/understand/research-projects/index.html) and contact Justin Peters at <jppeters@iu.edu>. YY will also be happy to discuss. 
