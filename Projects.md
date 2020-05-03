@@ -6,3 +6,4 @@
 1. [[Making a successful team]].
 1. [[Types of projects]] 
 1. [[Project ideas]]
+1. [[Visualization process]]
