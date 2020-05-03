@@ -1,3 +1,3 @@
-In the final paper, you need to show your _visualization process_. 
+In the final paper, you need to show your _visualization process_. Data visualization is iterative by nature, involving a constant loop of experiments and self-critiques. Because this is an essential core of how you produce good data visualization, you need to show your ability to do so. 
 
-https://twitter.com/seanjtaylor/status/1185415182761254912
+A short but nice example is here in a tweet thread: https://twitter.com/seanjtaylor/status/1185415182761254912 He effectively exposes how each experiment informs him to make decisions about what to try and how. 
