@@ -12,6 +12,10 @@ Sometimes, the whole point of the visualization is to communicate (inconceivably
 - [The Biggest Stars in the Universe](https://www.youtube.com/watch?v=M4M6wlBjU38)
 - [A New Perspective on Cost of War](http://demonocracy.info/infographics/usa/cost_of_war/cost_of_war.html)
 
+# Wealth gap
+
+- [Wealth shown to scale](https://mkorostoff.github.io/1-pixel-wealth/)
+
 # Xkcd's direct visualizations
 
 - [Radiation dose chart](http://www.xkcd.com/radiation/)
