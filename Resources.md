@@ -14,6 +14,24 @@ See also http://yyahnwiki.appspot.com/Information_visualization
 - [r/datasets](https://www.reddit.com/r/datasets/)
 - ["Data is plural" newsletter](https://tinyletter.com/data-is-plural) and [archive](https://docs.google.com/spreadsheets/d/1wZhPLMCHKJvwOkP4juclhjFgqIY8fQFMemwKL2c64vk/edit#gid=0)
 
+## D3.js or Vega
+
+- https://observablehq.com/@observablehq/user-manual - Observable is probably THE BEST platform to create web-based interactive visualizations. Either you use D3 or Vega, start from the ObservableHQ. 
+
+### Vega, Vega-lite, Altair
+
+- https://github.com/uwdata/visualization-curriculum
+
+### D3
+
+- http://d3js.org
+- http://yyahnwiki.appspot.com/D3.js - a collection of resources
+- http://bl.ocks.org/mbostock - a lot of examples by the creator of D3.js
+- http://bost.ocks.org/mike/ - Mike Bostock's homepage
+- Online playgrounds
+  - http://jsfiddle.net
+  - http://phrogz.net/JS/d3-playground/
+
 ## Python stack
 
 ### Jupyter notebook
@@ -46,16 +64,6 @@ See also http://yyahnwiki.appspot.com/Information_visualization
 ### Bokeh
 
 - http://bokeh.pydata.org/en/latest/
-
-## D3.js
-
-- http://d3js.org
-- Online playgrounds
-  - http://jsfiddle.net
-  - http://phrogz.net/JS/d3-playground/
-- http://yyahnwiki.appspot.com/D3.js - a collection of resources
-- http://bl.ocks.org/mbostock - a lot of examples by the creator of D3.js
-- http://bost.ocks.org/mike/ - Mike Bostock's homepage
 
 ## People, Media, Forums, Blogs, and creators about Visualization
 
