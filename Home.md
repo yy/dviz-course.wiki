@@ -16,6 +16,7 @@
 ## Subjects
 
 - [[Visualizing mathematics and statistics]]
+- [[Visualizing nature]]
 - [[Visualizing scale]]
 - [[Visualizing algorithms]]
 - [[Visualizing uncertainty]]
