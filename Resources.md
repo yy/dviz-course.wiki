@@ -1,6 +1,6 @@
 # Resources
 
-See also http://yyahnwiki.appspot.com/Information_visualization
+See also https://yyiki.org/wiki/Data%20visualization/
 
 ## Datasets
 
