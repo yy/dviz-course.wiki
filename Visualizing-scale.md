@@ -31,3 +31,4 @@ Sometimes, the whole point of the visualization is to communicate (inconceivably
 
 - [538: gun deaths](https://fivethirtyeight.com/features/gun-deaths)
 - [Only 9% of America Chose Trump and Clinton as the Nominees](https://www.nytimes.com/interactive/2016/08/01/us/elections/nine-percent-of-america-selected-trump-and-clinton.html)
+- [Drowning in plastic: Visualising the world’s addiction to plastic bottles](https://graphics.reuters.com/ENVIRONMENT-PLASTIC/0100B275155/index.html)
