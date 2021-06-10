@@ -28,7 +28,7 @@ To show this, you want to:
 
 # Proposal
 
-A short (2-4 pages) document that contains:
+A document that contains:
 
 - Project title
 - Team members (1-4 people; keep in mind that a larger team is expected to do much more than a smaller one) 
