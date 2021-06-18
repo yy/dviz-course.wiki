@@ -23,3 +23,4 @@
 - [[Music visualization]]
 - [[Sports visualization]]
 - [[Politics visualization]]
+- [[Network visualization]]
