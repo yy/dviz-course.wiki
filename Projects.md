@@ -1,4 +1,4 @@
-- [[Project schedule and deliverables]]
+- [[Project deliverables]]
 
 # Advice and resources
 
