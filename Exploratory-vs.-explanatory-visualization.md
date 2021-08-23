@@ -4,7 +4,7 @@ Although exploratory and explanatory visualizations have slightly different aims
 
 ## Exploratory visualizations
 
-- [Map of Reddit](http://opensource.datacratic.com/mtlpy50/)
+- [Map of Reddit](https://anvaka.github.io/map-of-reddit/)
 
 ## Explanatory visualizations
 
