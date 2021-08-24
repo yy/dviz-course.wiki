@@ -4,6 +4,15 @@
 - [[Basemap]]
 - [[spaCy]]
 
+# Installation
+You can install all dependencies at once using the below `pip` command.
+```sh
+$ pip install -r requirements.txt
+```
+Alternatively, you can use `conda` to install packages.
+```sh
+$ conda install --file requirements.txt
+```
 
 # Canvas
 
