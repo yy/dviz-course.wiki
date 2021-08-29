@@ -3,9 +3,6 @@ If you are using jupyter notebook (or jupyter lab) locally on your system, follo
 1. Simply download the file in `.html` format.
    * File -> Download as -> HTML (.html)
 
-If in any case you get a latex error or an error stating that you need to install latex, you need to download latex.
-Here is the link to download latates latex software: https://www.latex-project.org/get/
-
 
 # Google Colab
 If you are using Google Colab follow these steps to export your notebook to `HTML` format:
