@@ -20,3 +20,5 @@ If you are using Google Colab follow these steps to export your notebook to `HTM
 5. When you are in the same directory as the file, use the following command:
    * `jupyter nbconvert --to html filename.ipynb`
 6. You will see a new `.html` file with the same file name.
+
+You can go through the `nbconvert` installation guide on the official page here: https://nbconvert.readthedocs.io/en/latest/install.html
