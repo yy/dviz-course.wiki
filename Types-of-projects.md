@@ -34,7 +34,7 @@ The idea is visualizing underlying data as clearly as possible to elucidate your
 
 ### Society, health, and economy
 
-- [Racial dotmap](https://demographics.virginia.edu/DotMap/)
+- [Racial dotmap](http://racialdotmap.demographics.coopercenter.org)
 - [Our world in data:Financing healthcare](https://ourworldindata.org/financing-healthcare/)
 - [How the Recession Reshaped the Economy, in 255 Charts](http://www.nytimes.com/interactive/2014/06/05/upshot/how-the-recession-reshaped-the-economy-in-255-charts.html)
 - [Where Are The Jobs?](http://www.robertmanduca.com/projects/jobs.html)
