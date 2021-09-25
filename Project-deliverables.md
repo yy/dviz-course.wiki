@@ -1,8 +1,8 @@
 # Overview
 
-1. [Project proposal](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#proposal)
-1. [Final presentations](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#final-presentation)
-1. [Final paper](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#final-report)
+1. [Project proposal](https://github.com/yy/dviz-course/wiki/Project deliverables#proposal)
+1. [Final presentations](https://github.com/yy/dviz-course/wiki/Project deliverables#final-presentation)
+1. [Final paper](https://github.com/yy/dviz-course/wiki/Project deliverables#final-report)
 
 <!--
 
