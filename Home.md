@@ -2,6 +2,7 @@
 - [[Resources]]
 - [[Projects]]
 - [[Critiques]]
+- [[FAQs]]
 
 # Visualization topics
 
