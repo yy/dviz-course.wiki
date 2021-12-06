@@ -89,7 +89,7 @@ Also don't be limited by these requirements. Add sections as necessary.
 
 (For residential students, this may be replaced by SICE Research Symposium)
 
-Follow the [Ignite format](https://en.wikipedia.org/wiki/Ignite_(event)). Create 40 slides that [auto-advance every 15 seconds](https://www.youtube.com/watch?v=pSzm6TLmKew), which means you need to tinker carefully and practice multiple times. 
+Your presentation should follow the [Ignite format](https://en.wikipedia.org/wiki/Ignite_(event)). Create 40 slides that [auto-advance every 15 seconds](https://www.youtube.com/watch?v=pSzm6TLmKew). This means the presentation will be exactly 10 minutes in total. The intention of this framework is to keep slides lightweight and make sure presentations move forward quickly. You will need to tinker carefully and practice your presentation multiple times. 
 
 For the residential course, please submit your slides the day before the class. 
 
