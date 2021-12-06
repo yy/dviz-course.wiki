@@ -106,7 +106,9 @@ Your presentation should address the following:
 
 # Final report
 
-A document that contains
+You will need to submit your code and a report on your work. Ideally, your code will be in well-documented Jupyter notebooks (e.g. see [Peter Norvig's notebooks](http://norvig.com/ipython/) or good Kaggle exploratory data visualization kernels).
+
+The report has no minimum or maximum length, but you need to make sure all the topics are thoroughly addressed in clear writing. The report should contain:
 
 - Project title
 - Team members
@@ -120,4 +122,6 @@ A document that contains
 - Discussion, Conclusion, and Future work: what have you learned? what could be the next project?
 - References
 
+<!--
 The report can be accompanied by Jupyter notebooks that are well-documented (e.g. see [Peter Norvig's notebooks](http://norvig.com/ipython/) or good Kaggle exploratory data visualization kernels).
+-->
