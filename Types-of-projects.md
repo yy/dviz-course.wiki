@@ -1,3 +1,5 @@
+[[Projects]]
+
 Some major project types that you can consider (but not limited to):
 
 - [Data analysis](https://github.com/yy/dviz-course/wiki/Types-of-projects#data-analysis)
