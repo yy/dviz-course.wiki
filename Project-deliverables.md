@@ -1,3 +1,5 @@
+[[Projects]]
+
 # Overview
 
 - [[Project ideas]]
