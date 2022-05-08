@@ -1,4 +1,4 @@
-Some major project types that you can consider:
+Some major project types that you can consider (but not limited to):
 
 - [Data analysis](https://github.com/yy/dviz-course/wiki/Types-of-projects#data-analysis)
 - [Revelatory data visualization](https://github.com/yy/dviz-course/wiki/Types-of-projects#revelatory-data-visualization)
@@ -12,8 +12,7 @@ A very nice to do this type of project is to pick a [Kaggle](https://www.kaggle.
 
 ## Examples
 
-Here are some examples of Python exploratory data analysis projects. Most of
-them are pretty extensive but you can get the idea.
+Here are some examples of Python exploratory data analysis projects. Most of them are pretty extensive but you can get the idea.
 
 - [An example machine learning notebook](https://github.com/rhiever/Data-Analysis-and-Machine-Learning-Projects/blob/master/example-data-science-notebook/Example%20Machine%20Learning%20Notebook.ipynb) by [Randal S. Olson](http://www.randalolson.com)
 - [The Reddit map](http://opensource.datacratic.com/mtlpy50/)
@@ -28,18 +27,18 @@ them are pretty extensive but you can get the idea.
 
 # Revelatory data visualization
 
-The idea is visualizing underlying data as clearly as possible to elucidate your message. Sometimes the data is rather simple, but simply visualizing the data can be an amazing visualization project. 
+The idea is to visualize underlying data as clearly as possible to elucidate your message. Sometimes the data is rather simple, but simply visualizing the data can be an amazing visualization project. 
 
 ## Examples
 
 ### Society, health, and economy
 
 - [Racial dotmap](http://racialdotmap.demographics.coopercenter.org)
-- [Our world in data:Financing healthcare](https://ourworldindata.org/financing-healthcare/)
+- [Our world in data: Financing healthcare](https://ourworldindata.org/financing-healthcare/)
 - [How the Recession Reshaped the Economy, in 255 Charts](http://www.nytimes.com/interactive/2014/06/05/upshot/how-the-recession-reshaped-the-economy-in-255-charts.html)
 - [Where Are The Jobs?](http://www.robertmanduca.com/projects/jobs.html)
 - [You Draw It: How Family Income Predicts Children’s College Chances](http://www.nytimes.com/interactive/2015/05/28/upshot/you-draw-it-how-family-income-affects-childrens-college-chances.html)
-- [Money, Race and Success: How Your School District Compares](http://www.nytimes.com/interactive/2015/05/28/upshot/you-draw-it-how-family-income-affects-childrens-college-chances.html)
+- [Money, Race, and Success: How Your School District Compares](http://www.nytimes.com/interactive/2015/05/28/upshot/you-draw-it-how-family-income-affects-childrens-college-chances.html)
 - [Shipmap](https://www.shipmap.org/)
 - [NYT: Mapping Migration in the United States](http://www.nytimes.com/2014/08/16/upshot/mapping-migration-in-the-united-states-since-1900.html)
     - [Where We Came From and Where We Went, State by State](http://www.nytimes.com/interactive/2014/08/13/upshot/where-people-in-each-state-were-born.html)
