@@ -1,16 +1,12 @@
 # Overview
 
+- [[Project ideas]]
+- [[Types of projects]]
+
+## Deliverables
 1. [Project proposal](https://github.com/yy/dviz-course/wiki/Project-deliverables#proposal)
 1. [Final presentations](https://github.com/yy/dviz-course/wiki/Project-deliverables#final-presentation)
 1. [Final paper](https://github.com/yy/dviz-course/wiki/Project-deliverables#final-report)
-
-<!--
-
-2. TBD: [Mid-term presentations](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#mid-term-presentation)
-3. TBD: [Mid-term report](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#mid-term-report) due
-1. TBD: [Final project proposal or progress report](https://github.com/yy/dviz-course/wiki/Project-schedule-and-deliverables#final-project-proposal-or-progress-report) due
-1. TBD: (due date may change. Check Canvas): [SoIC Research Symposium](https://github.com/yy/dviz-
--->
 
 # General remarks on the project reports
 
