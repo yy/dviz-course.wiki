@@ -36,46 +36,28 @@ A document that contains:
 - Datasets and methods: Have you identified the dataset? If you haven't I'd strongly encourage you to reconsider your project. Obtaining and cleaning datasets can take a long time. What does it look like? If it is a tabular dataset what kinds of columns (data types) are there? What kinds of visualization methods do you plan to apply? Why? At the end, by explaining some details about the dataset, you need to convincingly argue that the dataset is adequate for your project and proposed visualizations. 
 - References
 
-## Rubric
-
-
 # Final presentation
 
-(For residential students, this may be replaced by SICE Research Symposium)
+Record a 10-minute video and upload on YouTube (you can either publish it or make it unlisted). The format is up to you. Pack it with serious visualizations but also make it interesting and fun!! It will be judged based on (i) how strong the case it makes, (ii) the quality of the visualizations that it features, and (iii) the production and delivery of the presentation. 
 
-Your presentation should follow the [Ignite format](https://en.wikipedia.org/wiki/Ignite_(event)). Create 40 slides that [auto-advance every 15 seconds](https://www.youtube.com/watch?v=pSzm6TLmKew). This means the presentation will be exactly 10 minutes in total. The intention of this framework is to keep slides lightweight and make sure presentations move forward quickly. You will need to tinker carefully and practice your presentation multiple times. 
-
-For the residential course, please submit your slides the day before the class. 
-
-If you are in the online section, take a look at the following page: [[Recording and sharing your presentation]]. 
-
-Your presentation should address the following:
-
-- Motivation: why is it interesting? why should we care?
-- Relevant existing work and visualization techniques: what are the relevant existing visualizations on this topic? What are the relevant visualization techniques for your data?
-- Research questions or objectives: what do you want to investigate? What do you expect to see? What do you plan to create?
-- Results: what have you found? What are your visualization results? What do you see from your visualizations?
-- Insights: what kinds of insights did you get from the visualizations?
-- Future work: what would be interesting as the next step?
+See also [[Recording and sharing your presentation]]. 
 
 # Final report
 
 You will need to submit your code and a report on your work. Ideally, your code will be in well-documented Jupyter notebooks (e.g. see [Peter Norvig's notebooks](http://norvig.com/ipython/) or good Kaggle exploratory data visualization kernels).
 
-The report has no minimum or maximum length, but you need to make sure all the topics are thoroughly addressed in clear writing. The report should contain:
+The report has no minimum or maximum length, but you need to make sure all the topics are thoroughly addressed in clear writing. The format and ingredients for the final report will depend on the types of projects that you do. For instance, if it is about analyzing an interesting dataset, the report should contain:
 
 - Project title
 - Team members
 - Abstract: a brief summary of what your project is about. 
 - Introduction (motivation, background, and objectives)
   - why your project is important or interesting? why should we care? 
-  - Show existing work that uses similar or relevant datasets or techniques that you envision to use. Provide critiques on existing visualizations. 
+  - Show existing work that uses similar or relevant datasets or techniques that you envision using. Provide critiques on existing visualizations. 
   - What did you want to investigate? What did you expect to see? What are the objectives?
-- Process: analysis of data, candidate visualization methods, failed experiments, why certain method did not work while others did, and so on
+- Process: analysis of data, candidate visualization methods, failed experiments, why certain methods did not work while others did, and so on
 - Results and insights: your visualizations, interpretations, and insights you got. 
 - Discussion, Conclusion, and Future work: what have you learned? what could be the next project?
 - References
 
-<!--
-The report can be accompanied by Jupyter notebooks that are well-documented (e.g. see [Peter Norvig's notebooks](http://norvig.com/ipython/) or good Kaggle exploratory data visualization kernels).
--->
+If the project is more about creating a software package or a website, then the report may focus more on the technical aspects of the project. 
