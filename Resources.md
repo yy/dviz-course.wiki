@@ -100,6 +100,7 @@ See also https://yyiki.org/wiki/Data%20visualization/
   - http://chartporn.org
 
 - Twitter
+  - Search for #dataviz or similar keywords
   - https://twitter.com/DataIsBeautiful (r/DataIsBeautiful)
   - https://twitter.com/flowingdata
   - https://twitter.com/mbostock
@@ -112,6 +113,7 @@ See also https://yyiki.org/wiki/Data%20visualization/
   - https://twitter.com/benbendc
   - https://twitter.com/IsabelMeirelles
   - https://twitter.com/JanWillemTulp
+  - https://twitter.com/puddingviz
 
 - YouTube
   - [3Blue1Brown](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw?&ab_channel=3Blue1Brown): A YouTube channel with amazing math visualizations and animations. 
