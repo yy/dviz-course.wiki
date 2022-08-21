@@ -38,7 +38,7 @@ A document that contains:
 
 # Final presentation
 
-Record a 10-minute video and upload on YouTube (you can either publish it or make it unlisted). The format is up to you. Pack it with serious visualizations but also make it interesting and fun!! It will be judged based on (i) how strong the case it makes, (ii) the quality of the visualizations that it features, and (iii) the production and delivery of the presentation. 
+Record a 10-minute (please respect the time!) video and upload on YouTube (you can either publish it or make it unlisted). The format is up to you. Pack it with serious visualizations but also make it interesting and fun!! It will be judged based on (i) how strong the case it makes, (ii) the quality of the visualizations that it features, and (iii) the production and delivery of the presentation. 
 
 See also [[Recording and sharing your presentation]]. 
 
