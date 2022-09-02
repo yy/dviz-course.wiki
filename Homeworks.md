@@ -1,4 +1,6 @@
-# Notebook file format info
+# Intro to jupyter notebooks
+
+This video has introductory information on jupyter notebooks for anyone new to jupyter: 
 
 [https://www.youtube.com/watch?v=VB2UfsdaoDE](https://www.youtube.com/watch?v=VB2UfsdaoDE)
 
@@ -13,4 +15,4 @@ Exceptions to this rule:
 
 # How to export a notebook in HTML
 
-[https://github.com/yy/dviz-course/wiki/How-to-export-a-notebook-in-HTML](https://github.com/yy/dviz-course/wiki/How-to-export-a-notebook-in-HTML)
+[[How to export a notebook in HTML]]
