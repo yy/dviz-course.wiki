@@ -9,6 +9,10 @@ These are some random ideas that may be fun to pursue.
 - Visualizing uncertainties: There have been some innovative attempts to visualize the uncertainty in the data. For instance, [this map visualization](https://www.urban.org/urban-wire/explaining-uncertainty-poverty-rates) animates many resampled results to show the uncertainty in the data. [This technique](https://medium.com/@uwdata/value-suppressing-uncertainty-palettes-426130122ce9) uses ambiguous colors. See also [[Visualizing uncertainty]].  
 - Creating educational animations: You can pick a challenging mathematical (statistical) concept and create an animation that effectively explains it. See https://simplystatistics.org/2017/08/08/code-for-my-educational-gifs/ as examples and source code. 
 
+# Society
+
+- The crime statistics of Bloomington (and other cities in Indiana): https://bloomington.in.gov/public-safety/annual-reports 
+
 # Quantified self
 
 - Now there exist many apps that display personal data. For instance, Apple Health or Strava visualizes your heart rate during the exercise session. It would be interesting to write a critique on some of these visualizations (for instance, there are lots of issues with Apple Health's visualizations) and create an 'improved' visualizations that address the shortcomings of existing ones. 
