@@ -12,6 +12,7 @@ These are some random ideas that may be fun to pursue.
 # Society
 
 - The crime statistics of Bloomington (and other cities in Indiana): https://bloomington.in.gov/public-safety/annual-reports 
+- A tool to visualize parking lots of a given region by analyzing the open street map data (see https://twitter.com/the_transit_guy/status/1572971758189252609) 
 
 # Quantified self
 
