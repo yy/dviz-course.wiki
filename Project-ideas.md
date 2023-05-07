@@ -1,5 +1,15 @@
 These are some random ideas that may be fun to pursue. 
 
+# Bloomington
+
+- https://data.bloomington.in.gov
+- The crime statistics of Bloomington (and other cities in Indiana): https://bloomington.in.gov/public-safety/annual-reports 
+- Bloomington crash data visualization
+
+# Society
+
+- A tool to visualize parking lots of a given region by analyzing the open street map data (see https://twitter.com/the_transit_guy/status/1572971758189252609) 
+
 # Visualization tweets
 
 - Can you make a series of short videos and tweets that effectively communicate a concept with data visualization? 
@@ -9,10 +19,6 @@ These are some random ideas that may be fun to pursue.
 - Visualizing uncertainties: There have been some innovative attempts to visualize the uncertainty in the data. For instance, [this map visualization](https://www.urban.org/urban-wire/explaining-uncertainty-poverty-rates) animates many resampled results to show the uncertainty in the data. [This technique](https://medium.com/@uwdata/value-suppressing-uncertainty-palettes-426130122ce9) uses ambiguous colors. See also [[Visualizing uncertainty]].  
 - Creating educational animations: You can pick a challenging mathematical (statistical) concept and create an animation that effectively explains it. See https://simplystatistics.org/2017/08/08/code-for-my-educational-gifs/ as examples and source code. 
 
-# Society
-
-- The crime statistics of Bloomington (and other cities in Indiana): https://bloomington.in.gov/public-safety/annual-reports 
-- A tool to visualize parking lots of a given region by analyzing the open street map data (see https://twitter.com/the_transit_guy/status/1572971758189252609) 
 
 # Quantified self
 
