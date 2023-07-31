@@ -40,6 +40,8 @@ A document that contains:
 
 Record a 10-minute (please respect the time!) video and upload on YouTube (you can either publish it or make it unlisted). The format is up to you. Pack it with serious visualizations but also make it interesting and fun!! It will be judged based on (i) how strong the case it makes, (ii) the quality of the visualizations that it features, and (iii) the production and delivery of the presentation. 
 
+When you're done, feel free to share your presentation on Slack and get some feedbacks from fellow students & instructors! It's great to see what others have done. So I strongly encourage you to share it!
+
 See also [[Recording and sharing your presentation]]. 
 
 # Final report
