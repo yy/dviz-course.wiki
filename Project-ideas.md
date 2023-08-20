@@ -3,9 +3,29 @@ These are some random ideas that may be fun to pursue.
 # Local data (Bloomington)
 
 - https://data.bloomington.in.gov
+
+## Crime
 - The crime statistics of Bloomington (and other cities in Indiana): https://bloomington.in.gov/public-safety/annual-reports 
+
+## Transportation
 - Bloomington crash data visualization: https://specials.idsnews.com/car-crash-dashboard-monroe-county/
 - Land use of transportation modes (see also https://whatthestreet.com)
+- Finance of transportation - budget analysis visualization
+- Parking visualization: city parking stock
+- IU parking stock visualization
+- Bike parking visualization
+- Parking utilization visualization
+- Residential parking zone visualization
+- Scooter routes and availability visualization
+- Bike counter data analysis
+
+## Housing
+- Rate of ownership and rental in each neighborhood
+- Neighbor association
+
+## Trees
+- Visualization of IU/Bloomington trees
+
 
 # Society
 
