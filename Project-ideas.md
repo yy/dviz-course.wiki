@@ -4,7 +4,7 @@ These are some random ideas that may be fun to pursue.
 
 - https://data.bloomington.in.gov
 - The crime statistics of Bloomington (and other cities in Indiana): https://bloomington.in.gov/public-safety/annual-reports 
-- Bloomington crash data visualization
+- Bloomington crash data visualization: https://specials.idsnews.com/car-crash-dashboard-monroe-county/
 
 # Society
 
