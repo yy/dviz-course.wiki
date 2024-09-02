@@ -28,12 +28,10 @@ See also https://yyiki.org/wiki/Data%20visualization/
 ### D3
 
 - http://d3js.org
-- http://yyahnwiki.appspot.com/D3.js - a collection of resources
-- http://bl.ocks.org/mbostock - a lot of examples by the creator of D3.js
-- http://bost.ocks.org/mike/ - Mike Bostock's homepage
-- Online playgrounds
-  - http://jsfiddle.net
-  - http://phrogz.net/JS/d3-playground/
+- [Learn D3: Introduction](https://observablehq.com/@d3/learn-d3)
+- https://observablehq.com/@d3/gallery
+- [Introduction to SVG and D3.js](https://observablehq.com/@sxywu/introduction-to-svg-and-d3-js) by Shirley Wu 
+
 
 ## Python stack
 
