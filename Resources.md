@@ -2,6 +2,9 @@
 
 See also https://yyiki.org/wiki/Data%20visualization/
 
+## General visualization resources
+- https://github.com/cxli233/FriendsDontLetFriends
+
 ## Datasets
 
 - [Awesome public datasets](https://github.com/caesar0301/awesome-public-datasets)
