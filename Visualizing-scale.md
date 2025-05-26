@@ -14,7 +14,7 @@ Sometimes, the whole point of the visualization is to communicate (inconceivably
 
 # Wealth gap
 
-- [Wealth shown to scale](https://mkorostoff.github.io/1-pixel-wealth/)
+- [Wealth shown to scale](https://eattherichtextformat.github.io/1-pixel-wealth/)
 
 # Xkcd's direct visualizations
 
